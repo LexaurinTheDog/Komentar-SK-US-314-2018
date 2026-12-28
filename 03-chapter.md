@@ -214,6 +214,13 @@ Ustanovenie zakotvuje automatický (ex lege) odkladný účinok podania návrhu 
 
 Ústavná sťažnosť podľa čl. 127 ústavy je kvantitatívne najvýznamnejším a prakticky najfrekventovanejším typom konania pred ústavným súdom – ide o subsidiárny prostriedok ochrany základných práv a slobôd jednotlivca (fyzickej aj právnickej osoby) proti zásahom verejnej moci. Legitimácia je koncipovaná tvrdením – postačuje, že sťažovateľ tvrdí porušenie svojich základných práv, dôvodnosť tohto tvrdenia sa posudzuje až v ďalšom konaní (pri predbežnom prerokovaní a následne meritórne). Zákon rozlišuje tri kategórie napadnuteľných aktov verejnej moci: právoplatné rozhodnutie, opatrenie a „iný zásah“, čím sa vytvára pomerne široký, hoci nie neobmedzený priestor ochrany, zahŕňajúci formalizované aj neformalizované prejavy výkonu verejnej moci. Kľúčovou podmienkou je, že namietané porušenie sa musí týkať vlastných základných práv a slobôd sťažovateľa, nie práv tretích osôb (výnimka actio popularis tu neplatí).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/4/2021](https://obcan.justice.sk/content/public/item/9c9088d9-204a-4cc5-9235-f5a611a98d08) — 31. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-32D-4-2021.md)
+  > „Táto ochrana je jednotlivcovi poskytovaná v ultimátnej rovine (po vyčerpaní dostupných prostriedkov nápravy) ústavným súdom, pričom iniciátorom konania je [v zmysle § 122 zákona č. 314/2018 Z.z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov (ďalej len „zákon č. 314/2018 Z.z.“)] jedine jednotlivec (sťažovateľ),“
+  >
+  > „teda osoba, ktorá tvrdí, že právoplatným rozhodnutím, opatrením alebo iným zásahom boli porušené jej základné práva a slobody.“
+
 ### § 123
 
 **Doslovné znenie:**
@@ -242,6 +249,11 @@ Odsek 1 vymedzuje kvalifikované obsahové náležitosti ústavnej sťažnosti, 
 Dvojmesačná lehota na podanie ústavnej sťažnosti je lehotou prekluzívnou (hmotnoprávnou), jej zmeškanie má za následok odmietnutie sťažnosti pre oneskorenosť bez možnosti odpustenia zmeškania. Ustanovenie precízne rieši viacero variantov počiatku plynutia lehoty podľa povahy napadnutého aktu: pri rozhodnutí je rozhodujúca právoplatnosť, pri opatrení či inom zásahu subjektívny moment, keď sa sťažovateľ o ňom mohol dozvedieť (teda objektivizovaná možnosť dozvedieť sa, nie skutočné dozvedenie sa). Osobitne sa rieši prípad, keď právoplatnosť nastáva vyhlásením alebo oznámením, no zároveň sa doručuje písomné vyhotovenie – lehota tu plynie od doručenia písomného vyhotovenia, a to buď sťažovateľovi, alebo (ak sa doručuje len jemu) jeho zástupcovi. Posledná veta rieši nadväznosť na mimoriadne opravné prostriedky – ak bol proti napadnutému rozhodnutiu podaný mimoriadny opravný prostriedok, lehota na sťažnosť voči pôvodnému rozhodnutiu plynie až od doručenia rozhodnutia o tomto mimoriadnom opravnom prostriedku, čím sa sťažovateľovi umožňuje najprv vyčerpať dostupné mimoriadne prostriedky bez rizika zmeškania lehoty na ústavnú sťažnosť.
 
 *(Účastníci konania a zúčastnená osoba)*
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/24/2023](https://obcan.justice.sk/content/public/item/e1a6363b-0238-46a5-8f74-4a891581493b) — 25. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-24-2023.md)
+  > „Uvedené výkladové pravidlo k poslednej vete § 124 zákona č. 314/2018 Z. z. o riadnom využití mimoriadneho opravného prostriedku sťažovateľom vo vzťahu k začiatku plynutia lehoty na podanie ústavnej sťažnosti síce z textu tohto ustanovenia priamo nevyplýva, predstavuje však ustálenú rozhodovaciu prax Ústavného súdu“
 
 ### § 125
 
@@ -338,6 +350,15 @@ Ustanovenie upravuje obligatórny a fakultatívny obsah vyhovujúceho nálezu. O
 > (2) Ten, kto vo veci vydal rozhodnutie, rozhodol o opatrení alebo vykonal iný zásah, je viazaný rozhodnutím ústavného súdu podľa § 133 ods. 3 písm. a) až d); toto rozhodnutie ústavného súdu je vykonateľné doručením.
 
 Ustanovenie upravuje záväznosť nálezu ústavného súdu vo vzťahu k orgánu, ktorého akt bol zrušený. Odsek 1 zakotvuje pri vrátení veci na ďalšie konanie dvojitú povinnosť dotknutého orgánu – procesnú povinnosť vec znovu prerokovať a rozhodnúť a hmotnoprávnu viazanosť právnym názorom vysloveným ústavným súdom, čo je kľúčový mechanizmus, ktorým sa zabezpečuje reálna (nielen formálna) náprava zisteného porušenia základných práv. Odsek 2 rozširuje záväznosť aj na ostatné nápravné opatrenia podľa § 133 ods. 3 písm. a) až d) (príkaz konať, zákaz pokračovania v porušovaní, príkaz obnoviť stav) a súčasne určuje ich vykonateľnosť už samotným doručením nálezu, teda bez potreby ďalšieho exekučného titulu – ide o priamy, bezprostredne pôsobiaci účinok rozhodnutia ústavného súdu, ktorý zdôrazňuje jeho postavenie ako orgánu ochrany ústavnosti s reálnou vynútiteľnosťou svojich rozhodnutí.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/56/2025](https://obcan.justice.sk/content/public/item/2a5638af-12c8-4cba-a363-42e6bcd5a318) — 26. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-56-2025.md)
+  > „Dovolací súd skôr ako pristúpi k posúdeniu, či je opodstatnená argumentácia dovolateľky o nesprávnom právnom posúdení veci považuje za podstatné zdôrazniť, že viazanosť právnym názorom vysloveným v rozhodnutí ústavného súdu, § 134 ods. 1 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky upravuje, čo sa v teórii označuje ako vertikálny precedens s kasačnou záväznosťou, kde „vyšší" orgán prikazuje „nižšiemu", ako má vo veci ďalej postupovať a rozhodnúť. Orgán verejnej moci je po náleze ústavného súdu povinný ho vykonať a riadiť sa ním pri prerokovávaní a rozhodovaní vo veci. Vec musí rozhodnúť a posúdiť tak, ako mu ústavný súd prikázal“
+  >
+  > „Viazanosť právnym názorom vyjadreným v kasačnom rozhodnutí inštančne vyššieho súdu (ale i právneho názoru vyjadreného v náleze ústavného súdu, ktorý stricto sensu nie je inštančne vyšším súdom) vyplýva zo zmyslu kasácie v právnom poriadku.“
+- *NS SR* [1VObdo/2/2020](https://obcan.justice.sk/content/public/item/5742a6c1-6550-470c-ae6d-eaa5b0e2986f) — 27. 4. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VObdo-2-2020.md)
+  > „Povinnosť postúpiť vec na prejednanie a rozhodnutie veľkému senátu najvyššieho súdu podľa ustanovenia § 48 ods. 1 Civilného sporového poriadku má trojčlenný senát dovolacieho súdu aj v situácii, ak o právnej otázke, ktorá má byť predmetom dovolacieho prieskumu, už rozhodol ústavný súd, a to aj vtedy, ak je vec prejednávajúci dovolací senát podľa ustanovenia § 134 ods. 1 zákona č. 314/2018 Z. z. o ústavnom súde viazaný právne záväzným názorom vysloveným v kasačnom náleze ústavného súdu.“
 
 ### § 135
 

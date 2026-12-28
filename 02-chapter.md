@@ -48,6 +48,11 @@ Toto ustanovenie plní legislatívno-technickú, no prakticky mimoriadne dôlež
 
 Ustanovenie dopĺňa všeobecné náležitosti podania podľa § 39 o špecifické obsahové požiadavky kladené na návrh na začatie konania. Ide o kumulatívne požiadavky – chýbajúca ktorákoľvek z nich zakladá vadu podania, ktorá môže (pri neodstránení na výzvu podľa § 56 ods. 3) viesť k odmietnutiu návrhu. Petit („akého rozhodnutia sa navrhovateľ domáha“) vymedzuje predmet konania a spolu s odôvodnením a označením protistrany tvorí jadro návrhu, ktorým je ústavný súd v zásade viazaný (§ 45). Odsek 3 zakotvuje povinné advokátske zastúpenie s kvalifikovanými formálnymi požiadavkami na plnomocenstvo – nestačí všeobecná plná moc, musí z nej výslovne vyplývať splnomocnenie práve na zastupovanie pred ústavným súdom, čo odráža osobitosť konania pred ústavným súdom oproti všeobecnému súdnictvu a zabezpečuje, že advokát koná s vedomím osobitného charakteru a dôsledkov tohto konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/39/2018](https://obcan.justice.sk/content/public/item/a2cf0bdc-5183-4c72-bebd-c4c6511e8cb1) — 21. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-39-2018.md)
+  > „Súd je preto povinný konanie prerušiť (§ 162 ods. 1 písm. b/ C. s. p.) a vec predložiť ústavnému súdu na rozhodnutie formou návrhu na začatie konania o súlade právnych predpisov, ktorý musí spĺňať náležitosti § 39 ods. 3, § 43 ods. 1 až 3 a § 75 písm. a/ až c/ zákona Národnej rady Slovenskej republiky č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov“
+
 ### § 44
 
 **Doslovné znenie:**
@@ -65,6 +70,11 @@ Inštitút hromadného návrhu reaguje na fenomén tzv. sériových (opakovanýc
 Ustanovenie kodifikuje zásadu viazanosti ústavného súdu petitom a dôvodmi návrhu, ktorá je logickým dôsledkom dispozičnej zásady vyjadrenej v § 41. Ústavný súd teda v zásade neskúma napadnutý akt v celom rozsahu ani zo všetkých myslateľných hľadísk, ale iba v rozsahu a z dôvodov, ktoré navrhovateľ vymedzil v petite a odôvodnení návrhu. Zákon však pripúšťa dve výnimky, ktoré reflektujú osobitnú povahu abstraktnej kontroly ústavnosti: § 89 umožňuje ústavnému súdu v konaní o súlade právnych predpisov vysloviť nesúlad aj ďalšieho, v návrhu neoznačeného predpisu, ak s ním priamo vecne súvisí zistený nesúlad, a § 131a (upravujúci osobitné konanie mimo tejto kapitoly) upravuje obdobnú výnimku. Táto zásada zároveň nevylučuje, aby ústavný súd sám právne kvalifikoval uplatnené dôvody (iura novit curia), viazanosť sa vzťahuje predovšetkým na skutkový rámec a rozsah napadnutia, nie na právnu argumentáciu ako takú.
 
 *(Šiesty diel – Prideľovanie vecí)*
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/53/2022](https://obcan.justice.sk/content/public/item/221a5567-0008-4fe7-a04c-c4a2b2bfcd59) — 30. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-53-2022.md)
+  > „Pokiaľ pritom Ústavný súd Slovenskej republiky nie je v zmysle § 45 a § 89 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov (ďalej len „zákon o ústavnom súde“), viazaný návrhom, analogicky by takto nemal byť viazaný ani súd správny, ktorým je i kasačný súd“
 
 ### § 46
 
@@ -370,6 +380,13 @@ Ustanovenie zakotvuje ako základné pravidlo tzv. zásadu vlastných trov – k
 
 Ustanovenie otvára osobitnú (zvláštnu) časť zákona upravujúcu konanie o súlade právnych predpisov – jadrovú kompetenciu abstraktnej kontroly ústavnosti (a legality) noriem. Vymedzuje okruh oprávnených navrhovateľov taxatívnym spôsobom v súlade s čl. 130 ods. 1 ústavy, pričom kombinuje politické subjekty s výrazným demokratickým mandátom (kvalifikovaná menšina poslancov, prezident, vláda) s inštitucionálnymi „strážcami“ zákonnosti a práv (generálny prokurátor, verejný ochranca práv, predseda súdnej rady) a napokon so subjektmi majúcimi konkrétny, na prejednávanú vec naviazaný záujem (všeobecný súd, senát ústavného súdu rozhodujúci o ústavnej sťažnosti). Osobitne zaujímavé je postavenie predsedu súdnej rady (písmeno g), ktorého aktívna legitimácia je vecne obmedzená len na predpisy týkajúce sa výkonu súdnictva, a verejného ochrancu práv (písmeno h), ktorého legitimácia je podmienená hrozbou ohrozenia základných práv a slobôd vrátane tých vyplývajúcich z medzinárodných zmlúv – zákon tu súčasne zavádza legálnu skratku „základné práva a slobody“ používanú v ďalších ustanoveniach tejto hlavy. Písmená d) a e) reagujú na tzv. konkrétnu (incidenčnú) kontrolu ústavnosti iniciovanú v súvislosti s prebiehajúcim individuálnym konaním pred všeobecným súdom alebo senátom ústavného súdu, čo demonštruje prepojenie abstraktnej a konkrétnej kontroly noriem v slovenskom ústavnom systéme.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžk/29/2020](https://obcan.justice.sk/content/public/item/65675457-79a1-41da-811d-aa6a46ecca5e) — 16. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-29-2020.md)
+  > „Kasačný súd vo vzťahu k tejto námietke poukazuje na ustanovenie § 74 zákona č. 314/ 2018 Z. z. o Ústavnom súde Slovenskej republiky, ktoré upravuje možnosť podať návrh na začatie konania podľa čl. 125 ods. 1 ústavy, pričom procesne legitimovaným je aj súd v súvislosti s prejednávanou vecou. Ak súd nevidel nesúlad ustanovenia právneho predpisu nižšej právnej sily a s príslušnou argumentáciou sa vysporiadal, nemal povinnosť podávať návrh na začatie konania o súlade právnych predpisov na podnet účastníka konania.“
+- *NSS SR* [2Usam/2/2019](https://obcan.justice.sk/content/public/item/2a2b9202-4e6c-487d-a39c-111e1f869551) — 30. 9. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Usam-2-2019.md)
+  > „Ako ďalší podporný argument treba uviesť, že ustanovenia § 357 a nasl. SSP je komplementárnou úpravou k ust. čl. 125 ods. 1 písm. d/ Ústavy Slovenskej republiky, pričom ani právna úprava konania o súlade právnych predpisov podľa § 74 - 93 zák. č. 314/2018 Z.z. o ústavnom súde a o zmene a doplnení niektorých zákonov neupravuje na podanie návrhu na začatie konania podľa čl. 125 ods. 1 Ústavy SR žiadnu lehotu.“
+
 ### § 75
 
 **Doslovné znenie:**
@@ -380,6 +397,11 @@ Ustanovenie otvára osobitnú (zvláštnu) časť zákona upravujúcu konanie o 
 > c) označenie predpisu vyššej právnej sily, jeho časti alebo niektorého jeho ustanovenia alebo medzinárodnej zmluvy, jej časti alebo niektorého jej ustanovenia, s ktorým napadnutý právny predpis podľa navrhovateľa nie je v súlade.
 
 Ustanovenie dopĺňa všeobecné náležitosti návrhu podľa § 43 o osobitné kvalifikačné požiadavky typické pre abstraktnú kontrolu noriem, ktorá má povahu porovnávacieho (komparatívneho) skúmania dvoch (alebo viacerých) právnych aktov rôznej právnej sily. Návrh musí presne identifikovať jednak napadnutý predpis (písmeno a), jednak referenčný predpis vyššej právnej sily alebo medzinárodnú zmluvu (písmeno c), a napokon musí obsahovať konkrétne dôvody nesúladu (písmeno b) – teda nestačí len formálne označenie dvoch noriem, navrhovateľ musí uviesť substantívnu argumentáciu, prečo považuje napadnutý predpis za rozporný s referenčnou normou. Táto trojprvková štruktúra (napadnutá norma – referenčná norma – dôvody rozporu) tvorí súradnice, v rámci ktorých je ústavný súd následne viazaný petitom a dôvodmi návrhu podľa § 45, čo v tejto oblasti nadobúda osobitný význam vzhľadom na možnú mimoriadne širokú škálu ústavných a zákonných noriem, s ktorými by napadnutý predpis teoreticky mohol byť v rozpore.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/39/2018](https://obcan.justice.sk/content/public/item/a2cf0bdc-5183-4c72-bebd-c4c6511e8cb1) — 21. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-39-2018.md)
+  > „Súd je preto povinný konanie prerušiť (§ 162 ods. 1 písm. b/ C. s. p.) a vec predložiť ústavnému súdu na rozhodnutie formou návrhu na začatie konania o súlade právnych predpisov, ktorý musí spĺňať náležitosti § 39 ods. 3, § 43 ods. 1 až 3 a § 75 písm. a/ až c/ zákona Národnej rady Slovenskej republiky č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov“
 
 ### § 76
 
@@ -477,6 +499,11 @@ Ustanovenie upravuje zastavenie konania z dôvodu odpadnutia predmetu konania (t
 
 *(Rozhodnutie)*
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sfk/1/2025](https://obcan.justice.sk/content/public/item/7b840f11-1ccd-49ad-b080-ea8e610989fe) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-1-2025.md)
+  > „Táto skutočnosť, by preto následne znemožnila kasačnému súdu podať zvažovaný návrh na Ústavný súd Slovenskej republiky, keďže z § 87 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov a contrario vyplýva prípustnosť návrhu len vo vzťahu k platnému zneniu právneho predpisu.“
+
 ### § 88
 
 **Doslovné znenie:**
@@ -491,6 +518,11 @@ Ustanovenie upravuje binárnu štruktúru meritórneho rozhodnutia v konaní o s
 > Ak ústavný súd v konaní o súlade právnych predpisov zistí nesúlad preskúmavaného právneho predpisu nižšej právnej sily, jeho časti alebo niektorého jeho ustanovenia s právnym predpisom vyššej právnej sily alebo s medzinárodnou zmluvou, a pritom v priamej vecnej súvislosti s predmetom svojho prieskumu zistí nesúlad aj ďalšieho právneho predpisu, jeho časti alebo niektorého jeho ustanovenia s tým istým právnym predpisom vyššej právnej sily alebo s tou istou medzinárodnou zmluvou, ktoré sú uvedené v návrhu na začatie konania o súlade právnych predpisov, vydá nález o zistenom nesúlade aj tohto ďalšieho právneho predpisu, jeho časti alebo niektorého jeho ustanovenia.
 
 Ustanovenie predstavuje výslovne uvedenú výnimku zo zásady viazanosti petitom a dôvodmi návrhu zakotvenej v § 45. Umožňuje ústavnému súdu rozšíriť výrok nálezu aj na ďalší, v petite návrhu síce spomenutý (musí byť „uvedený v návrhu“), ale nie nevyhnutne priamo napadnutý predpis, pokiaľ je s primárne skúmaným predpisom v priamej vecnej súvislosti a vykazuje rovnaký typ nesúladu s tou istou vyššou normou. Ide o pragmatické riešenie situácie, keď zistený protiústavný stav nie je izolovaný len na formálne označenú normu, ale prestupuje aj do súvisiacich ustanovení iného predpisu (typicky vykonávacieho alebo obsahovo nadväzujúceho predpisu), pri ktorých by bolo neefektívne a z hľadiska právnej istoty nežiaduce nútiť navrhovateľa alebo iný oprávnený subjekt začínať samostatné nové konanie. Podmienka, že tento ďalší predpis musí byť uvedený v návrhu, zachováva aspoň minimálnu väzbu na dispozičnú zásadu – nejde o úplne voľné rozšírenie predmetu konania nad rámec toho, čo bolo účastníkom konania vôbec známe a k čomu sa mohli v konaní vyjadriť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/53/2022](https://obcan.justice.sk/content/public/item/221a5567-0008-4fe7-a04c-c4a2b2bfcd59) — 30. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-53-2022.md)
+  > „Napriek všeobecnej viazanosti správneho súdu žalobným návrhom, poukazuje kasačný súd na to, že preskúmavanie všeobecne záväzných nariadení orgánov územnej samosprávy je de lege lata rozdelené medzi Ústavný súd Slovenskej republiky a to pri skúmaní súladu s ústavou a ústavnými zákonmi a ratifikovanými medzinárodnými zmluvami a správne súdy pri skúmaní súladu so zákonmi a vo veciach prenesenej štátnej správy aj s príslušnými podzákonnými právnymi predpismi. Pokiaľ pritom Ústavný súd Slovenskej republiky nie je v zmysle § 45 a § 89 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov (ďalej len „zákon o ústavnom súde“), viazaný návrhom, analogicky by takto nemal byť viazaný ani súd správny, ktorým je i kasačný súd“
 
 ### § 90
 
@@ -513,6 +545,11 @@ Ustanovenie dopĺňa všeobecnú úpravu doručovania a vyhlasovania (§ 68) o o
 
 Ustanovenie upravuje jadro materiálnych účinkov nálezu vyslovujúceho nesúlad – ide o kaskádový, dvojstupňový mechanizmus straty účinnosti a následne platnosti. Odsek 1 stanovuje okamžitý účinok: dňom vyhlásenia nálezu v zbierke zákonov napadnutý predpis (jeho časť či ustanovenie) stráca účinnosť – teda prestáva sa aplikovať, hoci formálne (dočasne) zostáva súčasťou právneho poriadku. Odsek 2 zavádza následnú, druhú fázu: vydávajúci orgán je právnym názorom vysloveným v náleze viazaný a má šesťmesačnú lehotu od vyhlásenia na to, aby uviedol predpis do súladu (typicky legislatívnou novelizáciou); ak tak neurobí, predpis definitívne stráca platnosť, teda je vyradený z právneho poriadku úplne, nielen z hľadiska účinnosti. Tento mechanizmus dáva zákonodarcovi (či inému normotvornému orgánu) priestor na vlastné legislatívne riešenie protiústavného stavu namiesto toho, aby ústavný súd sám v podstate „dotváral“ právny poriadok, pričom zároveň zaručuje, že ak orgán zostane nečinný, protiústavná norma z právneho poriadku nakoniec zanikne aj bez jeho aktívneho zásahu. Odsek 3 preberá rovnaké pravidlo o (ne)obnovení platnosti skôr zrušených predpisov a o revitalizácii predchádzajúceho znenia pri novelizáciách, aké platí pri predbežnom pozastavení účinnosti podľa § 84 ods. 1, čím sa zabezpečuje konzistentnosť právnych dôsledkov naprieč oboma štádiami konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/26/2021](https://obcan.justice.sk/content/public/item/30877ee7-dc10-4704-b256-c62ad4d7945d) — 25. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-26-2021.md)
+  > „Ústavný súd v tejto súvislosti zdôraznil, že právne účinky derogačného nálezu ústavného súdu v konaní podľa čl. 125 ods. 1 ústavy sú orientované (v zásade) pro futuro (ex nunc). Vyplýva to z čl. 125 ods. 3 a 6 ústavy, ktorého zákonným odrazom je § 91 ods. 1 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky. Ide o mechanizmus, ktorý po strate účinnosti normatívneho textu zasiahnutého nesúladom právnych predpisov (teda po pominutí spôsobilosti byť normatívnym podkladom pre tvorbu právnych vzťahov), keď taká strata nastáva (až a práve) dňom vyhlásenia derogačného nálezu ústavného súdu v zbierke zákonov (nie skôr, resp. spätne, teda ex tunc), predpokladá až následné zosúladenie právnych predpisov, a to legislatívnou činnosťou orgánov, ktoré derogačným nálezom ústavného súdu zasiahnuté právne predpisy vydali.“
+
 ### § 92
 
 **Doslovné znenie:**
@@ -529,6 +566,15 @@ Ustanovenie prenáša akcesorickú logiku už známu z § 84 ods. 2 (týkajúceh
 Ustanovenie rieši citlivú otázku dopadu straty účinnosti protiústavného predpisu na už právoplatne skončené individuálne konania – teda konflikt medzi zásadou právnej istoty (nedotknuteľnosť právoplatných rozhodnutí) a požiadavkou materiálnej spravodlivosti (odstránenie dôsledkov aplikácie protiústavnej normy). Zákon volí diferencovaný prístup podľa povahy konania. V trestných veciach (odsek 1), kde je v hre osobná sloboda a iné najzávažnejšie zásahy do práv jednotlivca, zákon priznáva strate účinnosti predpisu, na základe ktorého bol vydaný právoplatný, no ešte nevykonaný rozsudok, povahu dôvodu na mimoriadny opravný prostriedok – obnovu konania podľa Trestného poriadku, pokiaľ ústavný súd v konkrétnom náleze výslovne nerozhodne inak (teda nevylúči tento účinok, napríklad z dôvodov právnej istoty pri hromadnom type trestných vecí). Kľúčovou podmienkou je, že rozsudok ešte nebol vykonaný – ak už bol vykonaný (napr. trest odpykaný), tento mechanizmus sa neuplatní, čo zákon v odseku 1 implicitne vyplýva z jeho formulácie. V civilných a správnych veciach (odsek 2) zákon naopak uprednostňuje princíp právnej istoty – právoplatné rozhodnutia zostávajú nedotknuté (nedochádza k ich zrušeniu ani k automatickej obnove konania), avšak so signifikantným zmiernením: povinnosti nimi uložené už nemožno nútene vymáhať, čím sa aspoň pro futuro zamedzuje ďalšiemu vynucovaniu povinností vyplývajúcich z aplikácie protiústavnej normy, bez toho, aby sa narúšala stabilita už nastolených právnych vzťahov retroaktívnym zrušením rozhodnutí.
 
 *(TRETIA HLAVA – KONANIE O SÚLADE MEDZINÁRODNÝCH ZMLÚV)*
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžrk/6/2020](https://obcan.justice.sk/content/public/item/0eddb117-2a10-4383-822f-a7718fca688d) — 24. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžrk-6-2020.md)
+  > „Odpoveď na položenú otázku môžeme nájsť v § 93 zákona č. 314/2018 Z.z., v ktorom zákonodarca stanovil dopad účinkov nálezu na právoplatné rozhodnutia vydané v civilnom súdnom konaní alebo správnom súdnom konaní.“
+  >
+  > „nemá strata účinnosti tohto právneho predpisu (resp. jeho časti alebo ustanovenia) na právoplatnosť takéhoto rozhodnutia žiaden vplyv. Ak však takýmto rozhodnutím súdu bola uložená povinnosť, nemožno splnenie tejto povinnosti nútene vymáhať, t.j. takéto rozhodnutie ex lege prestáva byť exekučným … titulom.“
+- *NSS SR* [31D/1/2021](https://obcan.justice.sk/content/public/item/7eaa5968-69e1-4ac2-bff5-33e506f2adce) — 29. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-31D-1-2021.md)
+  > „Samotná ústava počíta so spätnými účinkami len v oblasti trestného zákonodarstva, a to v jej čl. 50 ods. 6. Parciálne modifikované prvky takých účinkov sú (avšak bez použiteľnosti v posudzovanom prípade) upravené v § 93 ods. 1 a 2 zákona č. 314/2018 Z. z., a to na účel kompenzácie skoršieho pôsobenia normatívnych účinkov právneho predpisu, ktorý sa následne v dôsledku vyhlásenia derogačného nálezu ústavného súdu ocitol (celkovo alebo čiastočne) v pozícii nesúladu s právnym predpisom vyššej právnej sily.“
 
 ### § 94
 
