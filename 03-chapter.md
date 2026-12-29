@@ -473,6 +473,11 @@ Ustanovenie zakotvuje základnú materiálnu podmienku prípustnosti konania o v
 
 Okruh subjektov oprávnených žiadať autoritatívny výklad ústavy je zámerne úzko vymedzený na najvyššie ústavné orgány a kvalifikovanú menšinu poslancov, čo zodpovedá závažnosti a celospoločenskému dosahu záväzného výkladu ústavných noriem. Osobitné postavenie má písmeno d) – všeobecný súd môže návrh podať len „v súvislosti s prejednávanou vecou“, teda nie abstraktne, ale výlučne ako incidenčnú otázku vznikajúcu v konkrétnom súdnom konaní, kde je výklad sporného ustanovenia ústavy nevyhnutný na rozhodnutie danej veci. Táto podmienka zužuje aktívnu legitimáciu súdov v porovnaní s ostatnými navrhovateľmi, ktorí môžu iniciovať výklad aj mimo súvislosti s konkrétnym prejednávaným prípadom, čo odráža rozdielne funkčné postavenie súdnej moci oproti zákonodarnej, výkonnej moci a generálnej prokuratúre vo vzťahu k tomuto typu konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/8/2022](https://obcan.justice.sk/content/public/item/c9375b12-5296-40af-9a45-dc78e5f38ac4) — 25. 1. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-8-2022.md)
+  > „Ustanovenie čl. 128 ods. 1 ústavy totiž predpokladá, že ústavný súd podáva výklad ústavy a ústavných zákonov, ak je vec sporná. Judikatúra už v tomto smere zdôraznila, že predmetom výkladu nemôže byť podústavná (zákonná) právna úprava (porov. napr. uznesenia sp. zn. II. ÚS 804/00 a PL. ÚS 45/2015) a predpokladom právomoci ústavného súdu je existencia konkrétneho sporu medzi dvoma ústavnými orgánmi o určitý výklad ustanovenia ústavy (porov. uznesenie sp. zn. PL. ÚS 11/09).“
+
 ### § 147
 
 **Doslovné znenie:**
@@ -888,6 +893,11 @@ Ustanovenie stanovuje priamy a mimoriadne prísny právny následok kladného (o
 > e) verejný ochranca práv.
 
 Konanie predstavuje mimoriadne dôležitý ústavný nástroj kontroly nad rozhodnutiami prijímanými v krízových situáciách (výnimočný alebo núdzový stav), počas ktorých dochádza k obmedzeniu základných práv a slobôd a k mimoriadnej koncentrácii výkonnej moci. Široký okruh navrhovateľov, ktorý na rozdiel od väčšiny predchádzajúcich konaní zahŕňa aj verejného ochrancu práv (písm. e), zodpovedá mimoriadnemu významu účinnej kontroly krízového riadenia štátu – práve v období núdzového alebo výnimočného stavu je riziko neprimeraného zásahu do základných práv najvyššie, preto zákon rozširuje okruh subjektov schopných iniciovať súdny prieskum aj o ombudsmana ako inštitucionálneho ochrancu základných práv fyzických a právnických osôb.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/44/2022](https://obcan.justice.sk/content/public/item/9e8d999f-e603-4abf-aa81-25cc991ed58d) — 19. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-44-2022.md)
+  > „Pre úplnosť kasačný súd dodáva, že v prípade uznesení vlády SR napadnutých sťažovateľkou, vydaných na základe čl. 5 ods. 2 ústavného zákona č. 227/2002 Z.z. o bezpečnosti štátu, v konaní podľa čl. 129 ods. 6 ústavy súd nie je procesne legitimovaným subjektom na podanie návrhu na začatie konania (§ 189 zákona č. 314/2018 Z.z.).“
 
 ### § 190
 
