@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [314/2018 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2018/314/)
 
-Vyťažených bolo 17 judikatúrnych téz z 15 miestnych rozhodnutí.
+Vyťažených bolo 18 judikatúrnych téz z 16 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -21,6 +21,13 @@ Vyťažených bolo 17 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 - *NS SR* [8Cdo/39/2018](judikatura/NS-SR-8Cdo-39-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/a2cf0bdc-5183-4c72-bebd-c4c6511e8cb1)) — 21. 8. 2019, uznesenie, citovaná pasáž
   > „Súd je preto povinný konanie prerušiť (§ 162 ods. 1 písm. b/ C. s. p.) a vec predložiť ústavnému súdu na rozhodnutie formou návrhu na začatie konania o súlade právnych predpisov, ktorý musí spĺňať náležitosti § 39 ods. 3, § 43 ods. 1 až 3 a § 75 písm. a/ až c/ zákona Národnej rady Slovenskej republiky č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov“
+
+### [§ 53](02-chapter.md)
+
+- *NSS SR* [14Svp/25/2022](judikatura/NSS-SR-14Svp-25-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/eb6c8daf-56dc-4705-849b-f41b8497538b)) — 30. 11. 2022, uznesenie, citovaná pasáž
+  > „V zmysle § 18 ods. 5 SSP zostávajú právne účinky spojené s podaním žaloby zachované, len ak táto bola v zákonnej lehote podaná na inom správnom súde a tento ju následne v zmysle § 18 ods. 2 SSP uznesením postúpil (vecne, miestne, kauzálne) príslušnému správnemu súdu.“
+  >
+  > „V danom prípade však žalobca nepodal žalobu … na správnom súde, ale na Ústavnom súde Slovenskej republiky, v dôsledku čoho ju ústavný súd ani Najvyššiemu správnemu súdu nepostupoval, ale (len) listom … ju vybavil odložením bez ďalšieho procesného postupu.“
 
 ### [§ 91](02-chapter.md)
 
@@ -38,11 +45,6 @@ Vyťažených bolo 17 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 - *NSS SR* [18SKomp/8/2022](judikatura/NSS-SR-18SKomp-8-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/c9375b12-5296-40af-9a45-dc78e5f38ac4)) — 25. 1. 2023, uznesenie, citovaná pasáž
   > „Ustanovenie čl. 128 ods. 1 ústavy totiž predpokladá, že ústavný súd podáva výklad ústavy a ústavných zákonov, ak je vec sporná. Judikatúra už v tomto smere zdôraznila, že predmetom výkladu nemôže byť podústavná (zákonná) právna úprava (porov. napr. uznesenia sp. zn. II. ÚS 804/00 a PL. ÚS 45/2015) a predpokladom právomoci ústavného súdu je existencia konkrétneho sporu medzi dvoma ústavnými orgánmi o určitý výklad ustanovenia ústavy (porov. uznesenie sp. zn. PL. ÚS 11/09).“
-
-### [§ 189](03-chapter.md)
-
-- *NSS SR* [7Svk/44/2022](judikatura/NSS-SR-7Svk-44-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/9e8d999f-e603-4abf-aa81-25cc991ed58d)) — 19. 12. 2022, uznesenie, citovaná pasáž
-  > „Pre úplnosť kasačný súd dodáva, že v prípade uznesení vlády SR napadnutých sťažovateľkou, vydaných na základe čl. 5 ods. 2 ústavného zákona č. 227/2002 Z.z. o bezpečnosti štátu, v konaní podľa čl. 129 ods. 6 ústavy súd nie je procesne legitimovaným subjektom na podanie návrhu na začatie konania (§ 189 zákona č. 314/2018 Z.z.).“
 
 ### [§ 134](03-chapter.md)
 
@@ -93,3 +95,8 @@ Vyťažených bolo 17 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 - *NS SR* [8Cdo/39/2018](judikatura/NS-SR-8Cdo-39-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/a2cf0bdc-5183-4c72-bebd-c4c6511e8cb1)) — 21. 8. 2019, uznesenie, citovaná pasáž
   > „Súd je preto povinný konanie prerušiť (§ 162 ods. 1 písm. b/ C. s. p.) a vec predložiť ústavnému súdu na rozhodnutie formou návrhu na začatie konania o súlade právnych predpisov, ktorý musí spĺňať náležitosti § 39 ods. 3, § 43 ods. 1 až 3 a § 75 písm. a/ až c/ zákona Národnej rady Slovenskej republiky č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov“
+
+### [§ 189](03-chapter.md)
+
+- *NSS SR* [7Svk/44/2022](judikatura/NSS-SR-7Svk-44-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/9e8d999f-e603-4abf-aa81-25cc991ed58d)) — 19. 12. 2022, uznesenie, citovaná pasáž
+  > „Pre úplnosť kasačný súd dodáva, že v prípade uznesení vlády SR napadnutých sťažovateľkou, vydaných na základe čl. 5 ods. 2 ústavného zákona č. 227/2002 Z.z. o bezpečnosti štátu, v konaní podľa čl. 129 ods. 6 ústavy súd nie je procesne legitimovaným subjektom na podanie návrhu na začatie konania (§ 189 zákona č. 314/2018 Z.z.).“

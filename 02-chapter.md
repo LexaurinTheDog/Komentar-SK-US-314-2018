@@ -147,6 +147,13 @@ Ustanovenie upravuje inštitút odloženia podania, ktorý treba dôsledne odli�
 
 *(Deviaty diel – Prerokovanie návrhu na začatie konania)*
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [14Svp/25/2022](https://obcan.justice.sk/content/public/item/eb6c8daf-56dc-4705-849b-f41b8497538b) — 30. 11. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-14Svp-25-2022.md)
+  > „V zmysle § 18 ods. 5 SSP zostávajú právne účinky spojené s podaním žaloby zachované, len ak táto bola v zákonnej lehote podaná na inom správnom súde a tento ju následne v zmysle § 18 ods. 2 SSP uznesením postúpil (vecne, miestne, kauzálne) príslušnému správnemu súdu.“
+  >
+  > „V danom prípade však žalobca nepodal žalobu … na správnom súde, ale na Ústavnom súde Slovenskej republiky, v dôsledku čoho ju ústavný súd ani Najvyššiemu správnemu súdu nepostupoval, ale (len) listom … ju vybavil odložením bez ďalšieho procesného postupu.“
+
 ### § 54
 
 **Doslovné znenie:**
