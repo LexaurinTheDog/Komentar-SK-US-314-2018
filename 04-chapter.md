@@ -17,6 +17,38 @@ Ustanovenie upravuje funkčnú príslušnosť na rozhodovanie o návrhu na obnov
 
 Ustanovenie konkretizuje meritórne kritériá rozhodovania o návrhu na obnovu konania, ktorého dôvodom je typicky rozhodnutie medzinárodného orgánu (predovšetkým Európskeho súdu pre ľudské práva) konštatujúce porušenie ľudských práv postupom alebo rozhodnutím samotného ústavného súdu. Kľúčovým testom je, či z rozhodnutia príslušného medzinárodného orgánu vyplýva alebo nevyplýva povinnosť opätovného preskúmania napadnutého rozhodnutia – ústavný súd teda neposudzuje vec znovu meritórne už vo fáze rozhodovania o prípustnosti obnovy, ale iba to, či medzinárodný orgán túto povinnosť záväzne uložil. Ak takáto povinnosť z medzinárodného rozhodnutia nevyplýva, návrh sa odmietne uznesením ako zjavne neopodstatnený bez ďalšieho vecného prejednania (odsek 1). Ak naopak povinnosť opätovného preskúmania vyplýva, ústavný súd nálezom obnovu povolí, zruší napadnuté rozhodnutie a podľa potreby aj ďalšie súvisiace rozhodnutia vydané v pôvodnom konaní – táto možnosť kaskádovitého zrušenia je dôležitá tam, kde pôvodné konanie vyústilo do viacerých na seba nadväzujúcich rozhodnutí a náprava vytýkanej vady si vyžaduje zásah aj do nich (odsek 2). Napokon odsek 3 upravuje procesný dôsledok povolenia obnovy: ústavný súd znovu prerokuje pôvodný návrh podľa príslušných ustanovení zákona, pričom je pri tomto novom prejednaní viazaný právnym názorom vysloveným v rozhodnutí medzinárodného orgánu – ide o transpozíciu medzinárodného záväzku vykonať nápravu do vnútroštátneho procesného rámca a zároveň o zabezpečenie reálnej účinnosti rozhodnutí orgánov, ktorých právomoc Slovenská republika uznala (typicky Výboru ministrov Rady Európy v súvislosti s výkonom rozsudkov ESĽP).
 
+**Rozsah zrušenia a výsledok obnoveného konania**
+
+**Odsek 1.** Po jednostrannej deklarácii vlády, ktorá uznala porušenie práv a zaviazala sa zaplatiť finančné zadosťučinenie, ESĽP vyčiarkol sťažnosť zo zoznamu prípadov. Ústavný súd z tohto rozhodnutia nevyvodil povinnosť opätovného prieskumu a návrh odmietol ako zjavne neopodstatnený.
+
+*ÚS SR, I. ÚS 607/2024, 30. 10. 2024, [ECLI:SK:USSR:2024:1.US.607.2024.1](https://www.ustavnysud.sk/docDownload/5c1d8991-feab-40f4-baf4-b830439a55bb), uznesenie, body 7 až 12.*
+
+**Odseky 2 a 3.** Po povolení obnovy nálezom II. ÚS 281/2022 a zrušení uznesenia zo 14. decembra 2016 sa ústavný súd opätovne zaoberal pôvodnou sťažnosťou. Tentoraz hodnotil námietky voči rozhodnutiu krajského súdu a nestrannosti sudkyne všeobecného súdu. Rozhodnutie považoval za riadne odôvodnené a sťažnosť odmietol ako zjavne neopodstatnenú. Povolenie obnovy teda otvorilo prieskum bez toho, aby predurčilo výsledok.
+
+*ÚS SR, II. ÚS 281/2022, 21. 9. 2022, [ECLI:SK:USSR:2022:2.US.281.2022.2](https://www.ustavnysud.sk/docDownload/ffc3875d-0b78-4585-bda8-aa87da05bdfb), nález, výroky 1 a 2 a body 21 až 23.*
+
+*ÚS SR, II. ÚS 898/2016, 14. 6. 2023, [ECLI:SK:USSR:2023:2.US.898.2016.1](https://www.ustavnysud.sk/docDownload/d2b0ec21-9d8b-4d08-b479-c9d7b7915de2), uznesenie po obnove, body 17 až 25.*
+
+**Čiastočná obnova pri uchovávaní výsledkov sledovania.** V náleze III. ÚS 117/2023 ústavný súd rozlíšil postup krajského súdu a postup Slovenskej informačnej služby (SIS). Vo vzťahu ku krajskému súdu obnovu nepovažoval za potrebnú. V časti týkajúcej sa nevyradenia a nezničenia materiálov v dispozícii SIS obnovu povolil. Z oboch pôvodných uznesení zrušil len dotknuté časti druhého výroku. Až v obnovených konaniach prikázal SIS zničiť vymedzené materiály a písomne informovať sťažovateľa.
+
+*ÚS SR, III. ÚS 117/2023, 12. 10. 2023, [ECLI:SK:USSR:2023:3.US.117.2023.2](https://www.ustavnysud.sk/docDownload/23235c96-0179-4f42-b3f8-ee341d9c907b), nález, výroky 1 až 5 a body 65 až 71.*
+
+*ÚS SR, III. ÚS 97/2012, 15. 5. 2024, [ECLI:SK:USSR:2024:3.US.97.2012.1](https://www.ustavnysud.sk/docDownload/4bf8db03-83ca-4657-87b8-80cee5fd37ef), nález po obnove, výroky 1 a 2 a body 40 až 49.*
+
+*ÚS SR, III. ÚS 490/2015, 21. 8. 2024, [ECLI:SK:USSR:2024:3.US.490.2015.2](https://www.ustavnysud.sk/docDownload/e8f49aad-0f5c-4d9d-bd8b-0e0b1bfc88fa), nález po obnove, výroky 1 a 2 a body 49 až 61.*
+
+**Prečo sa výsledky v príbuzných veciach líšili.** V uznesení IV. ÚS 577/2023 ústavný súd vysvetlil, že rozsudok ESĽP nespochybnil dôvod, pre ktorý predtým odmietol sťažnosť ako oneskorenú. Zároveň poukázal na možnosť samostatnej sťažnosti proti nečinnosti SIS. Aj v náleze II. ÚS 141/2023 súd posudzoval dostupnosť tejto nápravy a obnovu nepovolil. O samostatnej sťažnosti v tejto ďalšej veci rozhodol nálezom II. ÚS 49/2024, ktorým prikázal SIS bezodkladne zničiť dotknuté výsledky a písomne o tom sťažovateľa informovať.
+
+*ÚS SR, IV. ÚS 577/2023, 8. 11. 2023, [ECLI:SK:USSR:2023:4.US.577.2023.1](https://www.ustavnysud.sk/docDownload/56e42646-675d-455e-9ffd-5a8ff5c2bb17), uznesenie, body 27 až 32.*
+
+*ÚS SR, II. ÚS 141/2023, 19. 11. 2024, [ECLI:SK:USSR:2024:2.US.141.2023.1](https://www.ustavnysud.sk/docDownload/fe8ad186-6c56-421a-b595-016f22c57b39), nález, body 74 až 86.*
+
+*ÚS SR, II. ÚS 49/2024, 29. 1. 2025, [ECLI:SK:USSR:2025:2.US.49.2024.1](https://www.ustavnysud.sk/docDownload/92d0b6a2-0400-468d-9f19-29dacdb13bdb), nález, výroky 1 a 2 a body 41, 42 a 64 až 70.*
+
+**Rozsah úspechu sťažovateľa.** Nález z 29. januára 2025 vyslovil okrem iného porušenie čl. 19 ods. 2 ústavy a čl. 10 ods. 2 listiny. Vo výroku však zostala bez rozhodnutia námietka podľa prvých odsekov týchto článkov. V dopĺňacom náleze ústavný súd doplnil štvrtý výrok a vo zvyšku sťažnosti nevyhovel. Pretrvávajúce nezničenie materiálov posúdil ako zásah do súkromného života. Sťažovateľ osobitne neodôvodnil zásah do dôstojnosti, cti, dobrej povesti alebo ochrany mena. Príkaz zničiť materiály a písomne informovať sťažovateľa zostal zachovaný.
+
+*ÚS SR, II. ÚS 49/2024, 11. 3. 2025, [ECLI:SK:USSR:2025:2.US.49.2024.2](https://www.ustavnysud.sk/docDownload/c167b681-7bb9-4c16-82a4-337baf2f57d1), dopĺňací nález, doplnený výrok 4 a body 2 až 4.*
+
 *(DEVÄTNÁSTA HLAVA – PRÁVOMOC ÚSTAVNÉHO SÚDU V DISCIPLINÁRNYCH VECIACH)*
 
 *(Disciplinárne veci)*
@@ -224,6 +256,10 @@ Ustanovenie zaraďuje kanceláriu ústavného súdu medzi samostatné rozpočtov
 > (3) Na lehoty, ktoré dňom nadobudnutia účinnosti tohto zákona neuplynuli, sa použijú ustanovenia tohto zákona; ak však zákon doteraz ustanovoval lehotu dlhšiu, uplynie lehota až v tomto neskoršom čase.
 
 Prechodné ustanovenia upravujú aplikáciu nového procesného rámca na konania začaté ešte podľa predchádzajúcej právnej úpravy (zákona č. 38/1993 Z. z.). Základným pravidlom je okamžitá procesná aplikabilita nového zákona – ak nie je ustanovené inak, použije sa aj na konania začaté pred 28. februárom 2019 (odsek 1), teda zákon sleduje zásadu procesnej retroaktivity (nepravej), typickú pre procesné predpisy, ktoré sa spravidla aplikujú na už prebiehajúce konania odo dňa účinnosti, na rozdiel od hmotnoprávnych noriem. Súčasne sa však chránia nadobudnuté procesné pozície – právne účinky úkonov, ktoré v konaní nastali do rozhodného dňa, zostávajú zachované (odsek 2), čím sa vylučuje, aby zmena procesnej úpravy spôsobila neplatnosť alebo neúčinnosť úkonov vykonaných v súlade s dovtedy platným právom. Osobitné pravidlo obsahuje odsek 3 pre plynúce lehoty – uplatní sa nová úprava lehôt, avšak s výhradou priaznivejšieho (dlhšieho) režimu podľa doterajšieho zákona, ak bola pôvodná lehota dlhšia – ide o zásadu ochrany legitímnych očakávaní účastníkov konania, ktorí sa mohli spoliehať na dlhšiu lehotu platnú v čase, keď im začala plynúť.
+
+**Sťažnosť doručená pred zmenou procesného predpisu.** Ústavný súd dostal sťažnosť 18. apríla 2018. Pri jej predbežnom prerokovaní v septembri 2019 vychádzal už zo zákona č. 314/2018 Z. z. V bodoch 25 až 28 pripomenul aj zachovanie právnych účinkov úkonov, ktoré nastali do 28. februára 2019, a na posúdenie dôvodov odmietnutia použil § 56.
+
+*Ústavný súd SR, uznesenie zo dňa 5. 9. 2019, [II. ÚS 223/2019](https://www.ustavnysud.sk/docDownload/6c581d5d-2c42-4540-a4ee-add9387c390a).*
 
 ### § 247
 

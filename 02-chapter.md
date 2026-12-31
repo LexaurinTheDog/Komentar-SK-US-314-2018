@@ -53,6 +53,18 @@ Ustanovenie dopĺňa všeobecné náležitosti podania podľa § 39 o špecifick
 - *NS SR* [8Cdo/39/2018](https://obcan.justice.sk/content/public/item/a2cf0bdc-5183-4c72-bebd-c4c6511e8cb1) — 21. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-39-2018.md)
   > „Súd je preto povinný konanie prerušiť (§ 162 ods. 1 písm. b/ C. s. p.) a vec predložiť ústavnému súdu na rozhodnutie formou návrhu na začatie konania o súlade právnych predpisov, ktorý musí spĺňať náležitosti § 39 ods. 3, § 43 ods. 1 až 3 a § 75 písm. a/ až c/ zákona Národnej rady Slovenskej republiky č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov“
 
+**Odôvodnenie vo vzťahu ku každému rozhodnutiu.** Sťažovateľ vysvetlil výhrady k postupu pri podaní žiadosti o zahladenie odsúdenia. Nevysvetlil však, v čom malo jeho práva porušiť odmietnutie dovolania pre neprípustnosť. Ústavný súd spojil všeobecnú požiadavku odôvodnenia podľa § 43 ods. 1 s povinnosťou uviesť konkrétne skutkové a právne dôvody podľa § 123 ods. 1 písm. d). V časti týkajúcej sa najvyššieho súdu samotný výpočet článkov ústavy v petite nestačil (body 18 až 21).
+
+*Ústavný súd SR, uznesenie zo dňa 11. 11. 2021, [II. ÚS 530/2021](https://www.ustavnysud.sk/docDownload/0920eef0-031a-4c25-85d5-9c8a7cdf6bfa).*
+
+**Preukázanie zastúpenia v konaní o ústavnej sťažnosti.** Pri sťažnosti proti dovolaciemu rozhodnutiu ústavný súd samostatne preveroval zastúpenie advokátom podľa § 34 ods. 1 a pripojenie plnomocenstva podľa § 43 ods. 3. Sťažovateľ splnenie týchto požiadaviek nepreukázal. Súd popri tom zistil aj obsahové nedostatky sťažnosti.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 6. 2020, [II. ÚS 310/2020](https://www.ustavnysud.sk/docDownload/a8a8550d-6568-43d5-8fc6-799e50b9f7f8).*
+
+**Rozlíšenie rozhodnutia a postupu súdu.** Sťažovateľ napadol aj postup dovolacieho súdu. Pri kritike uznesenia však neuviedol nijaké samostatné procesné pochybenie pred jeho vydaním ani po ňom. Pre chýbajúce odôvodnenie tejto časti návrhu ju Ústavný súd odmietol podľa § 56 ods. 2 písm. c) (bod 14).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/db75922f-f187-4fa5-bdc1-0b5b156255db).*
+
 ### § 44
 
 **Doslovné znenie:**
@@ -75,6 +87,22 @@ Ustanovenie kodifikuje zásadu viazanosti ústavného súdu petitom a dôvodmi n
 
 - *NSS SR* [1Svk/53/2022](https://obcan.justice.sk/content/public/item/221a5567-0008-4fe7-a04c-c4a2b2bfcd59) — 30. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-53-2022.md)
   > „Pokiaľ pritom Ústavný súd Slovenskej republiky nie je v zmysle § 45 a § 89 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov (ďalej len „zákon o ústavnom súde“), viazaný návrhom, analogicky by takto nemal byť viazaný ani súd správny, ktorým je i kasačný súd“
+
+**Rozpor medzi petitom a dôvodmi.** Petit smeroval len proti uzneseniu o odmietnutí dovolania, hoci väčšina argumentov sa týkala odvolacieho konania. Ústavný súd SR v bodoch 7 až 10 vysvetlil, prečo by doplnenie ďalšieho rozhodnutia v tomto prípade znamenalo nový návrh. Preskúmal tie námietky, ktoré bolo možné vztiahnuť na odôvodnenie dovolacieho rozhodnutia.
+
+*Ústavný súd SR, uznesenie zo dňa 27. 9. 2022, [I. ÚS 504/2022](https://www.ustavnysud.sk/docDownload/26d33a76-3b88-4d23-a5df-3d814c2d9e8a).*
+
+**Rozšírenie okruhu napadnutých rozhodnutí.** V petite sťažovateľ vymedzil tri rozhodnutia v trestnej veci. V odôvodnení žiadal aj zastavenie konania o zahladení odsúdenia a v doplnení pripojil uznesenia o obnove s požiadavkou, aby sa nimi ústavný súd zaoberal. Ústavný súd v týchto žiadostiach nevidel relevantné doplnenie petitu. Samotné priloženie ďalších uznesení za týchto okolností nerozšírilo predmet prieskumu (body 27 až 29).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 4. 2021, [II. ÚS 185/2021](https://www.ustavnysud.sk/docDownload/5cbd2baa-5040-4df1-8796-47b3f5a69238).*
+
+**Právo uvedené len v odôvodnení sťažnosti.** Odkaz na čl. 50 ods. 2 ústavy v dôvodoch sťažnosti ústavný súd vyhodnotil ako súčasť argumentácie. Keďže všetky tvrdené nedostatky bolo možné posúdiť podľa ustanovení označených v petite, sťažovateľov nevyzval na jeho doplnenie (bod 6).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 1. 2026, [III. ÚS 22/2026](https://www.ustavnysud.sk/docDownload/efcc0f66-98aa-45b1-981e-149dfe55db02).*
+
+**Dosah dôvodov sťažnosti.** Sťažovateľ spochybnil posúdenie prípustnosti dovolania. Z týchto dôvodov mohol záväzný právny názor Ústavného súdu smerovať k prejednaniu dovolania. Otázka výsledku majetkového sporu zostávala mimo takto vymedzeného prieskumu (bod 13).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/db75922f-f187-4fa5-bdc1-0b5b156255db).*
 
 ### § 46
 
@@ -175,6 +203,22 @@ Ustanovenie prelamuje inak očakávanú zásadu chronologického vybavovania vec
 
 Ustanovenie upravuje procesné prekážky, ktoré zakladajú neprípustnosť návrhu bez ohľadu na jeho vecnú dôvodnosť. Písmeno a) kodifikuje zásadu ne bis in idem (prekážka rozsúdenej veci, rei iudicatae) s výslovnou výnimkou pre prípady, keď skoršie rozhodnutie bolo len procesné (napr. odmietnutie pre nesplnenie procesných podmienok) a v novom návrhu už boli tieto podmienky odstránené – navrhovateľ tak dostáva „druhú šancu“, len pokiaľ napraví pôvodný procesný nedostatok. Písmeno b) zakotvuje prekážku začatého konania (litispendencia) bránice paralelnému vedeniu dvoch konaní o tej istej veci. Písmeno c) vylučuje, aby sa ústavný súd stal opravnou inštanciou vo vzťahu k vlastným rozhodnutiam mimo zákonom upraveného inštitútu obnovy konania (čl. 133 ústavy, § 42 ods. 2 písm. r), čím sa chráni princíp právoplatnosti a záväznosti jeho rozhodnutí (pozri aj § 69 o neprípustnosti opravného prostriedku). Písmeno d) je odkazovacím ustanovením na osobitné dôvody neprípustnosti upravené v šiestej časti zákona pri konkrétnych typoch konaní.
 
+**Vec rozhodnutá aj po odmietnutí pre zjavnú neopodstatnenosť.** Ústavný súd SR porovnal námietky k nevykonaniu dôkazov s obsahom svojho skoršieho uznesenia III. ÚS 437/2021. O tých istých výhradách už obsahovo rozhodol v neprospech sťažovateľa. Aj takéto odmietnutie pri predbežnom prerokovaní preto v tejto časti bránilo novému konaniu (body 20 až 22).
+
+*Ústavný súd SR, uznesenie zo dňa 9. 11. 2023, [III. ÚS 581/2023](https://www.ustavnysud.sk/docDownload/54e71361-e7b9-46f1-826d-ebd0af71ccc9).*
+
+**Dve sťažnosti doručené v ten istý deň.** V bodoch 18 až 20 súd porovnal petit skoršej sťažnosti s neskorším podaním. Pri námietkach porušenia práva na súdnu ochranu a spravodlivé konanie zistil totožnosť veci. Neskoršiu sťažnosť v tejto časti odmietol podľa písm. b) v spojení s § 56 ods. 2. Námietku prieťahov posúdil samostatne.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 5. 2019, [II. ÚS 75/2019](https://www.ustavnysud.sk/docDownload/c7409dce-551e-4d67-a5dd-482e0b60395e).*
+
+**Možný nový priebeh konania po vrátení veci.** Ústavný súd pripustil, že po prípadnom zrušení rozsudku a vrátení veci by ďalšia nečinnosť okresného súdu v spojení s dovtedajším priebehom mohla vytvoriť odlišnú situáciu pre posúdenie prieťahov. Išlo o podmienenú úvahu (bod 17).
+
+*Ústavný súd SR, uznesenie zo dňa 13. 6. 2019, [II. ÚS 130/2019](https://www.ustavnysud.sk/docDownload/b4034b95-e1a3-49fb-b09f-e73962173991).*
+
+**Predchádzajúce rozhodnutie o postupe okresného súdu.** Ústavný súd pri opätovnej námietke voči okresnému súdu uplatnil prekážku rozhodnutej veci. Samostatne preskúmal postup krajského súdu a vyslovil porušenie práva na konanie bez prieťahov. Body 21 a 22 označujú skoršiu sťažnosť za oneskorenú, hoci výrok uznesenia II. ÚS 130/2019 uvádza zjavnú neopodstatnenosť (výroky 1 a 4, body 21 a 22).
+
+*Ústavný súd SR, nález zo dňa 30. 11. 2021, [III. ÚS 436/2021](https://www.ustavnysud.sk/docDownload/576e3f8a-0044-4d3c-8d0b-2de7763a3f53).*
+
 ### § 56
 
 **Doslovné znenie:**
@@ -194,6 +238,274 @@ Ustanovenie upravuje procesné prekážky, ktoré zakladajú neprípustnosť ná
 > (6) Ústavný súd návrh na začatie konania, ktorý prijal na ďalšie konanie, doručí ostatným účastníkom konania a zúčastnenej osobe s výzvou na vyjadrenie v lehote, ktorú určí; uvedené sa rovnako vzťahuje aj na konanie, ktoré predchádza prijatiu návrhu na ďalšie konanie.
 
 Ustanovenie upravuje jeden z najvýznamnejších inštitútov konania pred ústavným súdom – predbežné (tzv. sitovacie) prerokovanie, ktorého účelom je efektívne odfiltrovať návrhy, ktoré nemôžu byť úspešné, skôr než sa vec meritórne prerokuje, obvykle bez účasti navrhovateľa a bez ústneho pojednávania (odsek 1). Odsek 2 vypočítava taxatívne dôvody odmietnutia, ktoré možno rozdeliť na kompetenčné (písmeno a), zastupiteľské (písmeno b), formálne (písmeno c), procesné (písmeno d – neprípustnosť podľa § 55), legitimačné (písmeno e) a lehotové (písmeno f) dôvody, ku ktorým pri taxatívne vymenovaných typoch konaní (najmä ústavná sťažnosť a jej obdoby) pristupuje aj špecifický „slovenský“ inštitút zjavnej neopodstatnenosti (písmeno g) – teda odmietnutie bez plnohodnotného meritórneho prieskumu už na základe zjavnej neexistencie priestoru na porušenie namietaných práv. Odsek 3 zavádza diferencovaný prístup k odstrániteľným vadám: pri niektorých typoch návrhov (najmä sťažnostiach fyzických a právnických osôb) má súd povinnosť vyzvať na odstránenie nedostatkov, kým pri iných, spravidla podávaných kvalifikovanými (štátnymi) subjektmi so silnejším predpokladom právnej erudície, sa výzva neposkytuje. Odsek 4 zavádza zjednodušené odôvodnenie pre opakované, v podstate zhodné sťažnosti odmietnuté z rovnakého dôvodu – nástroj proti zneužívaniu práva na ústavnú sťažnosť. Odsek 5 stanovuje, že ak súd návrh neodmietne, prijme ho na ďalšie konanie, pričom môže vymedziť aj užší rozsah prijatia (napr. len niektoré namietané práva alebo časti návrhu), čím fakticky čiastočne odmietne zvyšok bez toho, aby to bolo formálne oddelené rozhodnutie. Odsek 6 upravuje nadväzujúci kontradiktórny postup doručenia prijatého návrhu ostatným účastníkom a zúčastnenej osobe s výzvou na vyjadrenie, čím sa otvára ďalšia fáza konania.
+
+**Rozdielne dôvody odmietnutia v jednom uznesení.** Výhradu voči odpovedi dovolacieho súdu na námietky obvineného Ústavný súd SR preveril a odmietol podľa odseku 2 písm. g). Pri prieťahoch chýbalo vysvetlenie súvislosti s napadnutým rozhodnutím. V tejto časti použil písmeno c) a právne zastúpeného sťažovateľa na odstránenie nedostatkov nevyzval (body 10 až 23).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 9. 2022, [I. ÚS 504/2022](https://www.ustavnysud.sk/docDownload/26d33a76-3b88-4d23-a5df-3d814c2d9e8a).*
+
+**Odlišné dôvody odmietnutia v rámci jednej sťažnosti.** Pri opakovaných dôkazných výhradách išlo o neprípustnosť pre rozhodnutú vec. Pri obhajobe preskúmanej dovolacím súdom chýbala právomoc opätovne preskúmať napadnuté odvolacie uznesenie. Výhrady k nepredloženiu otázok iným súdom posúdil Ústavný súd SR ako zjavne neopodstatnené (body 16 až 28).
+
+*Ústavný súd SR, uznesenie zo dňa 9. 11. 2023, [III. ÚS 581/2023](https://www.ustavnysud.sk/docDownload/54e71361-e7b9-46f1-826d-ebd0af71ccc9).*
+
+**Tri dôvody odmietnutia jednej sťažnosti.** Pri námietke opomenutia dôkazu proti uzneseniu krajského súdu chýbala ústavnému súdu právomoc podľa odseku 2 písm. a). Pri neuplatnenej dovolacej námietke právnej kvalifikácie išlo o neprípustnosť podľa písmena d). Časť smerujúcu proti uzneseniu Najvyššieho súdu odmietol podľa písmena g) ako zjavne neopodstatnenú (body 27, 28 a 37).
+
+*Ústavný súd SR, uznesenie zo dňa 18. 11. 2020, [IV. ÚS 595/2020](https://www.ustavnysud.sk/docDownload/dc5e0c5f-d856-42fd-80e3-40cc2e07146c).*
+
+**Zrozumiteľnosť napriek nedostatkom.** Sťažnosť bez právneho zastúpenia umožňovala podľa bodu 9 obsahový prieskum aj bez výzvy na doplnenie. Ústavný súd z argumentácie určil namietané právo a po porovnaní výhrad s odôvodnením dovolacieho súdu sťažnosť odmietol podľa odseku 2 písm. g).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [II. ÚS 497/2021](https://www.ustavnysud.sk/docDownload/1ab44246-e230-4d21-a274-d65cc837413e).*
+
+**Zjavná neopodstatnenosť v čase posúdenia.** V bodoch 9 až 12 súd vysvetlil, prečo jednotlivé nedostatky pri pohybe spisu ešte neodôvodnili prijatie sťažnosti na prieťahy. Možnosť neskoršieho podania spojil s pokračovaním nečinnosti a zmenou jej intenzity.
+
+*Ústavný súd SR, uznesenie zo dňa 7. 2. 2023, [III. ÚS 56/2023](https://www.ustavnysud.sk/docDownload/efa05fbf-95e7-4669-8099-89bc6d887286).*
+
+**Chýbajúca príčinná súvislosť.** Pri predbežnom prerokovaní sťažnosti proti rozhodnutiam trestných súdov Ústavný súd skúmal, či tieto rozhodnutia vôbec mohli porušiť označené práva na prerokovanie veci bez zbytočných prieťahov a v primeranej lehote. V bodoch 8, 10 a 14 vysvetlil, prečo v danej veci chýbala príčinná súvislosť, a sťažnosť ako celok odmietol podľa ods. 2 písm. g) pre zjavnú neopodstatnenosť.
+
+*Ústavný súd SR, uznesenie zo dňa 29. 4. 2025, [IV. ÚS 209/2025](https://www.ustavnysud.sk/docDownload/46deba7b-a4a6-4625-9d2f-4302fdbb1258).*
+
+**Tri dôvody odmietnutia jednej sťažnosti.** Proti rozhodnutiu okresného súdu poskytoval ochranu krajský súd, preto ústavný súd v tejto časti nemal právomoc podľa § 56 ods. 2 písm. a). Voči krajskému súdu bola sťažnosť oneskorená podľa písmena f), keďže neprípustné dovolanie nezachovalo lehotu. Voči najvyššiemu súdu chýbalo konkrétne ústavnoprávne odôvodnenie, čo viedlo k odmietnutiu podľa písmena c) (body 7 až 21).
+
+*Ústavný súd SR, uznesenie zo dňa 11. 11. 2021, [II. ÚS 530/2021](https://www.ustavnysud.sk/docDownload/0920eef0-031a-4c25-85d5-9c8a7cdf6bfa).*
+
+**Súvislosť výhrad s napadnutým rozhodnutím.** Výhrady k použitiu práva a k uloženiu trestu smerovali k pôvodnému odsúdeniu. Ústavný súd pri preskúmaní uznesenia o obnove vysvetlil, prečo tieto výhrady nespochybnili posúdenie podmienok obnovy. Pre nedostatok príčinnej súvislosti medzi napadnutým uznesením krajského súdu a označenými právami odmietol túto časť sťažnosti podľa § 56 ods. 2 písm. g) (body 14 až 16).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 3. 2022, [IV. ÚS 131/2022](https://www.ustavnysud.sk/docDownload/e24cdbba-8473-4be6-8b9e-c0b9b9dd3254).*
+
+**Dôvod odmietnutia a poznámka k petitu.** Ústavný súd odmietol sťažnosť podľa ods. 2 písm. a) pre nedostatok právomoci (bod 20). Až nad rámec tohto dôvodu poukázal na nesúlad medzi petitom a argumentáciou. Petit smeroval proti postupu pred vydaním príkazov na odpočúvanie, kým námietky sa týkali odôvodnenia príkazov. Zjavnú neopodstatnenosť podľa písm. g) uviedol len ako ďalší možný dôvod odmietnutia (bod 21).
+
+*Ústavný súd SR, uznesenie zo dňa 13. 5. 2021, [III. ÚS 293/2021](https://www.ustavnysud.sk/docDownload/f2d5e067-bfbd-43b7-bede-f84d5eac7746).*
+
+**Dĺžka zaistenia a dĺžka trestného konania.** Námietky proti nevráteniu vecí a trvaniu zaistenia ústavný súd odmietol ako zjavne neopodstatnené. Pri námietke, ktorú formulácia petitu naznačovala vo vzťahu k trvaniu celého trestného konania, chýbal opis priebehu konania aj preukázanie využitia dostupných prostriedkov nápravy. V tejto časti súd použil ods. 2 písm. c) a d) (body 7 až 10).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 1. 2026, [III. ÚS 22/2026](https://www.ustavnysud.sk/docDownload/efcc0f66-98aa-45b1-981e-149dfe55db02).*
+
+**Zjavná neopodstatnenosť pri námietke proti odmietnutiu dovolania.** Ústavný súd pri predbežnom prerokovaní skúmal, či je medzi napadnutým uznesením a namietaným porušením práv taká príčinná súvislosť, ktorá by po prijatí sťažnosti reálne umožňovala vysloviť porušenie. Po posúdení povahy dovolacích námietok a rozsahu odpovede Najvyššieho súdu túto súvislosť nezistil. Sťažnosť odmietol v celom rozsahu, takže už nerozhodoval o zrušení uznesenia, vrátení veci ani náhrade trov (body 18 až 24).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 9. 2020, [III. ÚS 352/2020](https://www.ustavnysud.sk/docDownload/f0573257-40d6-4908-b959-18e34c97d62f).*
+
+**Zjavná neopodstatnenosť pri prieskume odmietnutia dovolania.** Ústavný súd skúmal, či Najvyšší súd zrozumiteľne odpovedal na podstatné otázky v rozsahu uplatneného dovolacieho dôvodu. Zohľadnil, že výhrady k preukázaniu úmyslu smerovali proti skutkovým záverom. V bodoch 21 až 23 uzavrel, že napadnutý postup a uznesenie neposkytujú podklad na ďalšie konanie o tvrdenom porušení práv, a sťažnosť odmietol podľa odseku 2 písm. g).
+
+*Ústavný súd SR, uznesenie zo dňa 29. 6. 2022, [II. ÚS 309/2022](https://www.ustavnysud.sk/docDownload/e84ffe45-a1b9-47a9-a8c8-c264f1368389).*
+
+**Dva dôvody odmietnutia jednej sťažnosti.** Výhrady k legitimácii oprávneného Ústavný súd preskúmal a v bode 15 ich odmietol pre zjavnú neopodstatnenosť podľa odseku 2 písm. g). Pri výhrade k premlčaniu zistil, že ju sťažovateľ v sťažnosti proti uzneseniu vyššieho súdneho úradníka neuplatnil. V bode 19 preto túto časť odmietol pre neprípustnosť podľa odseku 2 písm. d). Výber premlčacej lehoty tým vecne nevyriešil.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 5. 2024, [I. ÚS 259/2024](https://www.ustavnysud.sk/docDownload/ec56b9da-e8d1-47a9-b0ac-bfcc01f1b71c).*
+
+**Rozdielne dôvody odmietnutia v jednej trestnej veci.** Proti prvostupňovému rozsudku sťažovateľ využil odvolanie a odvolací súd ho vecne preskúmal. V tejto časti preto Ústavný súd použil odsek 2 písm. a) pre nedostatok právomoci. Vo vzťahu k odvolaciemu aj dovolaciemu rozhodnutiu nezistil ústavne relevantnú svojvôľu a príslušné časti sťažnosti odmietol podľa písmena g) pre zjavnú neopodstatnenosť (body 17 až 20).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 7. 2022, [III. ÚS 428/2022](https://www.ustavnysud.sk/docDownload/319e5537-cbee-4835-a2c0-aaaded89644e).*
+
+**Zjavná neopodstatnenosť pri požiadavke rozšíriť účinky dovolania.** ÚS v bodoch 28 až 43 preskúmal účel § 324 Trestného poriadku aj argument založený na čl. 6 dohovoru. Povinnosť rozšíriť účinky úspešného dovolania na sťažovateľa z nich nevyvodil. Sťažnosť odmietol podľa ods. 2 písm. g).
+
+*Ústavný súd SR, uznesenie zo dňa 18. 6. 2019, [II. ÚS 144/2019](https://www.ustavnysud.sk/docDownload/4281bb54-f441-4584-bfda-fce45e888010).*
+
+**Chýbajúce ústavnoprávne odôvodnenie pri predbežnom prerokovaní.** Ústavný súd vysvetlil, prečo sťažovateľa nevyzval na doplnenie odôvodnenia. Nedostatok zasiahol podstatnú obsahovú náležitosť sťažnosti. Sťažnosť odmietol podľa odseku 2 písm. c) pre nesplnenie zákonných náležitostí. O dôvodnosti námietok proti rozhodnutiu dovolacieho súdu meritórne nerozhodol.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 6. 2020, [II. ÚS 310/2020](https://www.ustavnysud.sk/docDownload/a8a8550d-6568-43d5-8fc6-799e50b9f7f8).*
+
+**Ústavná sťažnosť proti rozhodnutiu v exekúcii.** Ústavný súd skúmal, či okresný súd vysvetlil účinky platby ručiteľa a zachoval možnosť účastníkov vyjadriť sa. Nezistil svojvôľu ani namietané procesné pochybenie ústavnej intenzity. Sťažnosť vrátane odvodenej majetkovej námietky odmietol pre zjavnú neopodstatnenosť. Predmetom preskúmania bolo rozhodnutie v exekúcii, nie skoršie uznesenie NS o dovolaní.
+
+*Ústavný súd SR, uznesenie zo dňa 9. 11. 2021, [I. ÚS 435/2021](https://www.ustavnysud.sk/docDownload/85172257-52dd-48e5-8386-74e37dcd5328).*
+
+**Dve príčiny zjavnej neopodstatnenosti.** Pri námietke prieťahov podľa čl. 48 ods. 2 ústavy súd zdôraznil, že ešte pred doručením ústavnej sťažnosti bolo rozhodnuté aj o opravnom prostriedku. Pri čl. 6 ods. 1 dohovoru rozlíšil samotné rozhodovanie o povolení obnovy od nového rozhodovania o trestnom obvinení po jej povolení. V oboch častiach uplatnil ods. 2 písm. g).
+
+*Ústavný súd SR, uznesenie zo dňa 11. 10. 2023, [I. ÚS 543/2023](https://www.ustavnysud.sk/docDownload/89bb9388-b93b-44fd-979d-05bc7520626c).*
+
+**Dva dôvody odmietnutia v jednej daňovej veci.** V bode 31 ústavný súd pri námietkach proti krajskému súdu použil ods. 2 písm. a) v spojení s § 132 ods. 1. Pri námietkach proti kasačnému súdu sa zaoberal presvedčivosťou odôvodnenia vrátane vysvetlenia odklonu od skorších rozhodnutí. V bode 47 túto časť odmietol podľa ods. 2 písm. g).
+
+*Ústavný súd SR, uznesenie zo dňa 19. 1. 2021, [IV. ÚS 31/2021](https://www.ustavnysud.sk/docDownload/c7bc2550-3c0c-4235-bb3a-d9b4a3864a16).*
+
+**Rozdielne dôvody odmietnutia podľa napadnutého rozhodnutia.** Pri rozhodnutiach nižších súdov sa uplatnila právomoc súdov rozhodujúcich o opravných prostriedkoch, preto ústavný súd použil ods. 2 písm. a). Pri rozsudku najvyššieho súdu preskúmal odôvodnenie a nezistil súvislosť s namietanými právami, ktorá by umožňovala vysloviť ich porušenie. Túto časť odmietol podľa ods. 2 písm. g).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 6. 2021, [I. ÚS 243/2021](https://www.ustavnysud.sk/docDownload/a67d68b9-fb14-41c5-973c-fba420ad92dc).*
+
+**Dva dôvody odmietnutia v jednej sťažnosti.** Námietku porušenia čl. 6 ods. 1 dohovoru súd preskúmal z hľadiska pôsobnosti tohto ustanovenia a odmietol ju podľa ods. 2 písm. g) ako zjavne neopodstatnenú (body 27 a 28). Pri samostatnej námietke podľa čl. 6 ods. 1 ústavy chýbali konkrétne skutkové a právne dôvody. Túto časť odmietol podľa ods. 2 písm. c) pre nesplnenie zákonných náležitostí (body 31 až 33).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [II. ÚS 499/2021](https://www.ustavnysud.sk/docDownload/61672c81-16ee-4a57-87b4-6ae62ce1b7df).*
+
+**Dva dôvody odmietnutia v jednej veci.** Pri výhradách už preskúmaných v dovolaní sťažnosť smerovala iba proti odvolaciemu rozhodnutiu. Ústavný súd ju v tejto časti odmietol podľa ods. 2 písm. a) pre nedostatok právomoci (bod 13). Pri ďalších výhradách, ktoré sťažovateľ mohol uplatniť v dovolaní, no neurobil tak, použil písm. d) v spojení s § 132 ods. 2 (bod 20).
+
+*Ústavný súd SR, uznesenie zo dňa 9. 6. 2022, [I. ÚS 339/2022](https://www.ustavnysud.sk/docDownload/2a020c7e-be49-48f5-9cd3-bb99b9d91f9c).*
+
+**Odlišné dôvody odmietnutia v jednej veci.** Voči prvostupňovému a odvolaciemu rozhodnutiu chýbala ústavnému súdu právomoc vzhľadom na preskúmanie opravným súdom (bod 17). Voči dovolaciemu rozhodnutiu súd vyhodnotil aj vysvetlenie zloženia senátu a nepredloženia prejudiciálnych otázok. Túto časť odmietol pre zjavnú neopodstatnenosť (body 22 až 25 a 30).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 12. 2022, [III. ÚS 708/2022](https://www.ustavnysud.sk/docDownload/dfb0c976-ca38-4326-809f-25712ac18311).*
+
+**Rozdelenie námietok podľa možnosti dovolacieho prieskumu.** Pri výhradách proti odvolaciemu rozhodnutiu, ktoré mohol preskúmať dovolací súd, ústavný súd vyslovil nedostatok právomoci (body 30 a 31). Skutkové výhrady vylúčené z dovolacieho prieskumu odlíšil. Po posúdení zostávajúcich námietok odmietol sťažnosť vo zvyšku pre zjavnú neopodstatnenosť (body 71 až 82).
+
+*Ústavný súd SR, uznesenie zo dňa 19. 12. 2024, [I. ÚS 703/2024](https://www.ustavnysud.sk/docDownload/15945b28-3f5c-4ce0-820f-b0cff91ec833).*
+
+**Sťažnosť proti odmietnutiu dovolania po obnove.** V bodoch 13 až 15 ústavný súd zohľadnil možnosť odstrániť namietané pochybenia v obnovenom konaní. Pri absencii právoplatného rozhodnutia spôsobilého na dovolací prieskum nezistil potrebnú príčinnú súvislosť s namietaným porušením práv a sťažnosť odmietol pre zjavnú neopodstatnenosť.
+
+*Ústavný súd SR, uznesenie zo dňa 16. 4. 2025, [II. ÚS 205/2025](https://www.ustavnysud.sk/docDownload/329793a7-cf0a-4483-b1a5-588261911533).*
+
+**Dve rozhodnutia a dva dôvody odmietnutia.** Ochranu proti prvostupňovému rozsudku mohol poskytnúť odvolací súd, preto ústavnému súdu v tejto časti chýbala právomoc (bod 23). Vo vzťahu k odvolaciemu rozsudku sťažovateľka nevyužila dostupné dovolanie. Túto časť súd odmietol pre neprípustnosť (body 25 až 30).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 7. 2020, [IV. ÚS 334/2020](https://www.ustavnysud.sk/docDownload/101e44e9-ffc3-4690-aab8-b1801a330d1a).*
+
+**Chýbajúce zdôvodnenie pri právnom zastúpení.** Pri námietkach podľa charty súd v bodoch 28 až 30 vysvetlil, prečo nevyzval na doplnenie sťažnosti. Pri zastúpení advokátom by v tomto prípade nahrádzal úkony právnej služby. Túto časť odmietol podľa ods. 2 písm. c).
+
+*Ústavný súd SR, uznesenie zo dňa 31. 7. 2026, [I. ÚS 431/2026](https://www.ustavnysud.sk/docDownload/bdc5b076-842b-4921-8d19-4d7a3630fb64).*
+
+**Samostatné dôvody odmietnutia.** Pri námietke nedostatočného odôvodnenia ústavný súd preskúmal odpoveď krajského súdu a použil odsek 2 písm. g). Pri námietke opakovaného súdenia alebo trestania chýbala bližšia argumentácia, preto použil písmeno c). Na skoršie posúdenie tejto otázky odkázal iba nad rámec dôvodov odmietnutia (body 29, 31 a 32).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 3. 2024, [II. ÚS 125/2024](https://www.ustavnysud.sk/docDownload/0d76fb40-f810-4163-b87c-6853425d4a9e).*
+
+**Predbežné posúdenie podania bez advokáta.** Zo sťažnosti a z uznesenia predloženého na výzvu dokázal ústavný súd zistiť podstatu námietok. Preskúmal odpoveď najvyššieho súdu na tvrdenú novosť dôkazov a sťažnosť odmietol pre zjavnú neopodstatnenosť podľa odseku 2 písm. g) (body 9 až 15).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 11. 2025, [I. ÚS 672/2025](https://www.ustavnysud.sk/docDownload/f5aac32c-6e51-4202-8f93-bcaf33e93d6c).*
+
+**Kedy výzva na doplnenie nepomôže.** Podaniu chýbali konkrétne dôvody aj návrh rozhodnutia. Ústavný súd nevyzval na doplnenie, pretože preskúmanie prvostupňového uznesenia patrilo najvyššiemu súdu a sťažnosť proti jeho zrušujúcemu rozhodnutiu bola v okolnostiach veci neprípustná. Každú časť odmietol z príslušného samostatného dôvodu (body 3 a 5 až 7).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 4. 2023, [III. ÚS 207/2023](https://www.ustavnysud.sk/docDownload/67c806e7-f107-4c68-98b0-16472e88a0d0).*
+
+**Ochrana v konaní o sťažnosti proti zamietnutiu obnovy.** Zo zápisnice vyplynulo, že sťažovateľ podal sťažnosť proti uzneseniu špecializovaného súdu. Prípadné pochybenia v druhom napadnutom konaní mohol napraviť najvyšší súd. Ústavný súd preto túto časť podania odmietol pre nedostatok právomoci (body 17 až 21).
+
+*Ústavný súd SR, uznesenie zo dňa 9. 2. 2023, [I. ÚS 80/2023](https://www.ustavnysud.sk/docDownload/3080302f-256e-4fd7-8d51-549d700632e8).*
+
+**Rozdielne dôvody odmietnutia v jednej sťažnosti.** Pri totožných námietkach proti odvolaciemu rozhodnutiu patril prieskum dovolaciemu súdu, preto sa uplatnil ods. 2 písm. a). Pri odlišne uplatnených výhradách súd použil písm. d) pre nevyčerpanie prostriedkov ochrany. Samotné dovolacie rozhodnutie sťažovateľ nenapadol (body 15 až 16).
+
+*Ústavný súd SR, uznesenie zo dňa 18. 1. 2024, [I. ÚS 20/2024](https://www.ustavnysud.sk/docDownload/c35a1ba1-97ba-4e56-86b9-fc5a0578c5e3).*
+
+**Ústavná sťažnosť po rozhodnutí o náhrade škody.** Pri námietke chýbajúceho opisu škodlivého konania ústavný súd zohľadnil odôvodnenie civilného rozsudku aj znalecké dokazovanie v trestnej veci. Výška škody mala význam pre trestnú kvalifikáciu skutku. Po preskúmaní odpovedí aj na námietky k trovám a premlčaniu odmietol sťažnosť podľa ods. 2 písm. g) (body 24 až 30).
+
+*Ústavný súd SR, uznesenie zo dňa 16. 4. 2025, [II. ÚS 208/2025](https://www.ustavnysud.sk/docDownload/d4182a7c-7f30-44bb-a360-7d61d83036bb).*
+
+**Nová sťažnosť po úspešnej prvej sťažnosti.** Po vrátení veci najvyšší súd vysvetlil aj dosah chyby na evidenciu v registri trestov a možnosti podmienečného prepustenia. Ústavný súd považoval nové odôvodnenie za dostatočné. Ďalšiu sťažnosť proti opätovnému odmietnutiu dovolania odmietol pri predbežnom prerokovaní ako zjavne neopodstatnenú (body 24 až 26).
+
+*Ústavný súd SR, uznesenie zo dňa 2. 3. 2023, [III. ÚS 99/2023](https://www.ustavnysud.sk/docDownload/b4b40af1-78d3-430f-b5ae-c082f66e2095).*
+
+**Opakovanie dovolacích námietok v ústavnej sťažnosti.** Ústavný súd preskúmal odpovede najvyššieho súdu aj na námietky k ustanoveniu agentky, výsluchu pôvodných spoluobvinených a použitiu rozsudku z inej veci. V odôvodnení odmietnutia dovolania nezistil svojvôľu ani nedostatok dôvodov. Sťažnosť odmietol ako zjavne neopodstatnenú.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 5. 2024, [II. ÚS 273/2024](https://www.ustavnysud.sk/docDownload/fa921dcd-ac0f-4798-b687-9a58e7673d5a).*
+
+**Prieskum odôvodnenia pri predbežnom prerokovaní.** Ústavný súd preveril, či dovolací súd odpovedal na ťažiskové námietky. Akceptoval vysvetlenie, prečo nové hodnotenie vierohodnosti svedkov nespadalo do rozsahu daného dovolania. Ani po prijatí sťažnosti nevidel priestor na vyslovenie porušenia práv, preto ju odmietol ako zjavne neopodstatnenú (body 40 až 44).
+
+*Ústavný súd SR, uznesenie zo dňa 5. 9. 2019, [II. ÚS 223/2019](https://www.ustavnysud.sk/docDownload/6c581d5d-2c42-4540-a4ee-add9387c390a).*
+
+**Rozdielne dôvody odmietnutia v jednej veci.** Voči odvolaciemu rozhodnutiu chýbali konkrétne skutkové a právne dôvody, preto ústavný súd použil odsek 2 písm. c). Nedostatok právomoci podľa písmena a) spomenul iba ako ďalšiu prekážku, ktorá by nastala aj pri splnení tejto náležitosti. Časť proti dovolaciemu rozhodnutiu odmietol podľa písmena g) ako zjavne neopodstatnenú.
+
+*Ústavný súd SR, uznesenie zo dňa 27. 6. 2023, [II. ÚS 345/2023](https://www.ustavnysud.sk/docDownload/1f76cf91-f400-4c1a-826f-47cf83f274ab).*
+
+**Výhrada smerujúca iba proti vedľajšej úvahe.** Ústavný súd považoval námietky za zjavne neopodstatnené, keď sťažovateľ nespochybnil procesný dôvod, pre ktorý sa na ne v dovolaní nedalo prihliadnuť. Osobitne poznamenal, že svedkyňa aj napriek tvrdenému nátlaku vypovedala v prospech sťažovateľa (body 47 a 48).
+
+*Ústavný súd SR, uznesenie zo dňa 30. 9. 2021, [II. ÚS 408/2021](https://www.ustavnysud.sk/docDownload/9f4145f2-884b-4fff-b413-82a49df150d3).*
+
+**Rozlíšenie dôvodov odmietnutia.** Pri námietke porušenia čl. 149 ústavy chýbala ústavnému súdu právomoc, keďže toto ustanovenie nevymedzuje základné právo. Sťažnosť proti spôsobu vybavenia podnetov generálnou prokuratúrou vo vzťahu k právu na súdnu ochranu posúdil ako zjavne neopodstatnenú (body 31 až 35, 40 a 41).
+
+*Ústavný súd SR, uznesenie zo dňa 17. 9. 2019, [I. ÚS 383/2019](https://www.ustavnysud.sk/docDownload/520e0794-4f0c-4588-bad8-ef176202a3a5).*
+
+**Návrh na obnovu a nové konanie.** Pri hodnotení námietky podľa čl. 6 ods. 1 dohovoru ústavný súd odlíšil rozhodovanie o povolení obnovy od nového konania po jej povolení. V posudzovanej veci išlo o prvé štádium. Túto časť sťažnosti odmietol podľa odseku 2 písm. g) ako zjavne neopodstatnenú (body 17 a 18).
+
+*Ústavný súd SR, uznesenie zo dňa 4. 2. 2021, [III. ÚS 122/2021](https://www.ustavnysud.sk/docDownload/17554c2e-9d7d-405a-8683-42b5aef6114f).*
+
+**Dôvod odmietnutia podľa výroku.** Ústavný súd odmietol sťažnosť ako zjavne neopodstatnenú podľa odseku 2 písm. g). Pri podaní sťažnosti už okresný súd vo veci rozhodol. Osobitne súd posúdil aj intenzitu tvrdeného zásahu do práva na súdnu ochranu (výrok, body 16 a 18 až 19).
+
+*Ústavný súd SR, uznesenie zo dňa 13. 6. 2019, [II. ÚS 130/2019](https://www.ustavnysud.sk/docDownload/b4034b95-e1a3-49fb-b09f-e73962173991).*
+
+**Odmietnutie časti sťažnosti v náleze.** Podľa bodu 39 prijatie sťažnosti neuzavrelo otázku procesných podmienok. Po obnovení možnosti dovolacieho prieskumu ústavný súd odmietol podľa odseku 2 písm. a) časť smerujúcu proti rozsudku krajského súdu.
+
+*Ústavný súd SR, nález zo dňa 4. 8. 2022, [III. ÚS 198/2022](https://www.ustavnysud.sk/docDownload/96a1b5df-64bd-43f0-ad4e-ac65c14edb4f).*
+
+**Dva dôvody odmietnutia v jednom uznesení.** Voči rozsudkom nižších súdov ústavný súd uplatnil subsidiaritu a odsek 2 písm. a) (body 16 až 19). Námietky proti uzneseniu dovolacieho súdu preskúmal z hľadiska ústavnej prijateľnosti a odmietol ich podľa písmena g) ako zjavne neopodstatnené (body 38 a 42).
+
+*Ústavný súd SR, uznesenie zo dňa 16. 11. 2021, [IV. ÚS 585/2021](https://www.ustavnysud.sk/docDownload/56f5c26b-a4b1-433e-bffa-4172565c5722).*
+
+**Chýbajúce zastúpenie.** Ústavný súd odmietol sťažnosť pre zjavnú neopodstatnenosť podľa odseku 2 písm. g). Nedostatok zastúpenia neodstraňoval, lebo ani jeho odstránenie by v tejto veci nemohlo zmeniť výsledok (bod 23).
+
+*Ústavný súd SR, uznesenie zo dňa 9. 2. 2021, [IV. ÚS 71/2021](https://www.ustavnysud.sk/docDownload/8547531e-6e12-4755-963d-0cbd2696154b).*
+
+**Odlišný výsledok spoluobvinenej.** Pochybnosti o vedomej účasti spoluobvinenej, ktorými sa zaoberal iný senát, podľa ústavného súdu nespochybnili vinu sťažovateľa. Jeho sťažnosť odmietol pre zjavnú neopodstatnenosť (body 24 a 25).
+
+*Ústavný súd SR, uznesenie zo dňa 10. 1. 2023, [IV. ÚS 13/2023](https://www.ustavnysud.sk/docDownload/86af89eb-bba9-4b94-8c0a-9d964d4f50a7).*
+
+**Ústavnoprávna intenzita námietok.** Pri vysvetlení zjavnej neopodstatnenosti súd popri chýbajúcej príčinnej súvislosti uviedol aj intenzitu vytýkaných pochybení v konkrétnych okolnostiach. V tejto veci si vyžiadal napadnuté uznesenie a vyhodnotil odpoveď najvyššieho súdu na dovolacie dôvody ako dostatočnú (body 5, 6 a 10).
+
+*Ústavný súd SR, uznesenie zo dňa 14. 10. 2021, [III. ÚS 559/2021](https://www.ustavnysud.sk/docDownload/63df8b7d-ad50-413c-8be4-3895b922f274).*
+
+**Rozdielne dôvody zjavnej neopodstatnenosti.** Pri čl. 46 ods. 2 ústavy súd nezistil svojvôľu. Článok 6 ods. 1 dohovoru na tento daňový spor nepovažoval za použiteľný a poukázal aj na absenciu preventívno-represívnej sankcie. Pri čl. 13 dohovoru skúmal väzbu na obhájiteľné tvrdenie o porušení iného dohovorového práva. Obe časti sťažnosti odmietol podľa odseku 2 písm. g) (body 22 a 25 až 27).
+
+*Ústavný súd SR, uznesenie zo dňa 29. 11. 2022, [IV. ÚS 614/2022](https://www.ustavnysud.sk/docDownload/d7584511-d907-4eed-8831-e52e92d29121).*
+
+**Dva dôvody odmietnutia.** Pri námietke chýbajúceho upovedomenia o zmene procesného postavenia súd konštatoval nedostatok právomoci podľa odseku 2 písm. a). Pri výhrade k odpovedi najvyššieho súdu na použitie § 85 CSP považoval odôvodnenie za dostatočné. Uznesenie uvádza aj odmietnutie pre zjavnú neopodstatnenosť podľa písm. g) (body 30 až 34).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 7. 2020, [I. ÚS 361/2020](https://www.ustavnysud.sk/docDownload/454d47e2-a1ae-424b-b6b9-22b2f623ffd8).*
+
+**Preskúmanie odôvodnenia odmietnutého dovolania.** Ústavný súd preveril, ako najvyšší súd vysvetlil nedostatok oprávnenia intervenientky a vzťah procesnej úpravy k záväznosti rozsudku pre členov družstva. Nezistil možnosť porušenia namietaných práv a sťažnosť odmietol ako zjavne neopodstatnenú (body 26 a 30 až 32).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 4. 2020, [II. ÚS 151/2020](https://www.ustavnysud.sk/docDownload/06f586c0-5b29-42e6-9572-dae549eb9554).*
+
+**Prebiehajúce konanie o dovolaní generálneho prokurátora.** Ústavný súd zistil, že o napadnutom rozhodnutí okresného súdu v spore 24Cb/68/2016 už prebieha konanie 3ObdoG/2/2020. Sťažnosť preto odmietol podľa ods. 2 písm. d) ako predčasnú. Ďalšie nároky neposudzoval (body 12 až 15).
+
+*Ústavný súd SR, uznesenie zo dňa 19. 8. 2020, [III. ÚS 308/2020](https://www.ustavnysud.sk/docDownload/89bcdb88-4b34-41e7-aff1-0b34c483cc00).*
+
+**Procesný dôvod a doplňujúce posúdenie.** Ústavný súd najprv vyvodil odmietnutie podľa ods. 2 písm. c) pre chýbajúce dôvody. Nad tento rámec posúdil aj námietky, ktoré dokázal z podania vyvodiť, a pri oboch napadnutých rozhodnutiach vysvetlil aj ich zjavnú neopodstatnenosť (body 12 až 22).
+
+*Ústavný súd SR, uznesenie zo dňa 3. 3. 2022, [I. ÚS 125/2022](https://www.ustavnysud.sk/docDownload/ad19395c-b66a-4855-b708-2116e84b211e).*
+
+**Námietky proti rozsudku aj dovolaciemu uzneseniu.** Pri predbežnom prerokovaní ústavný súd posúdil zvlášť námietky voči zamietnutiu žaloby a odmietnutiu dovolania. Nezistil súvislosť s tvrdeným porušením procesných práv ani náznak zásahu do majetkových práv. Sťažnosť odmietol podľa ods. 2 písm. g) (body 29 až 30, 41 až 46).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 3. 2019, [I. ÚS 95/2019](https://www.ustavnysud.sk/docDownload/55c0d966-915a-4286-9041-bb705b5c90ee).*
+
+**Čiastočné prijatie sťažnosti.** Na ďalšie konanie prešli námietky podľa čl. 46 ods. 1 ústavy a čl. 6 ods. 1 dohovoru proti dovolaciemu uzneseniu. Pri ďalších námietkach súd odlíšil zjavnú neopodstatnenosť podľa odseku 2 písm. g) od nedostatku náležitostí podľa písm. c), najmä chýbajúceho odôvodnenia výhrad voči postupu súdu (body 11 až 15).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/db75922f-f187-4fa5-bdc1-0b5b156255db).*
+
+**Ďalšia sťažnosť po vecnom preskúmaní.** Po predchádzajúcich zrušujúcich nálezoch Ústavný súd preveril spôsob, akým dovolací súd zodpovedal otázku zodpovednosti správcu. Keďže vecné preskúmanie rešpektovalo skorší nález a súd vysvetlil aj význam oslobodzujúceho trestného rozsudku, sťažnosť odmietol podľa odseku 2 písm. g) (body 30 až 35).
+
+*Ústavný súd SR, uznesenie zo dňa 24. 4. 2024, [IV. ÚS 215/2024](https://www.ustavnysud.sk/docDownload/0081fb04-7645-4e48-bb79-e8b438620bf2).*
+
+**Odmietnutie po prijatí na ďalšie konanie.** Ústavný súd prijal sťažnosť 8. decembra 2022. Po preskúmaní dostupnosti dovolania v spore o prihlásenie pohľadávky ju 27. apríla 2023 odmietol podľa odseku 2 písm. d) pre nevyčerpanie účinného opravného prostriedku (body 1 a 36 až 38).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 4. 2023, [III. ÚS 688/2022](https://www.ustavnysud.sk/docDownload/e6f18a64-570a-410f-ac09-0953aff31070).*
+
+**Rozdielne dôvody odmietnutia.** Proti rozsudku krajského súdu bola dostupná ochrana v dovolacom konaní, preto Ústavný súd použil odsek 2 písm. a). Pri námietke porušenia súdnej ochrany a spravodlivého procesu uznesením dovolacieho súdu posúdil jeho dôvody a túto časť odmietol podľa písmena g) ako zjavne neopodstatnenú (body 16, 17 a 30).
+
+*Ústavný súd SR, uznesenie zo dňa 17. 8. 2022, [I. ÚS 444/2022](https://www.ustavnysud.sk/docDownload/718637bc-3681-44d1-b012-7e23706c3dbf).*
+
+**Rozsah prieskumu zastavenia dovolacieho konania.** Ústavný súd pri kontrole rozhodnutia o sťažnosti proti zastaveniu konania pre nezaplatenie poplatku nezistil pochybenie ústavnej závažnosti. Sťažnosť odmietol pre zjavnú neopodstatnenosť. Predmetom prieskumu nebola vecná správnosť rozsudku napadnutého dovolaním (body 1, 21 až 29).
+
+*Ústavný súd SR, uznesenie zo dňa 12. 2. 2026, [III. ÚS 101/2026](https://www.ustavnysud.sk/docDownload/d11e955f-992a-4ceb-a0c5-7facf80719d0).*
+
+**Kontrola posúdenia platobnej schopnosti.** Všeobecné súdy sa podľa Ústavného súdu zaoberali dôkazmi dlžníčky a hodnotili krytie záväzkov jej finančným majetkom. Ústavný súd nezistil svojvôľu ústavnej závažnosti a sťažnosť proti uzneseniu krajského súdu odmietol podľa odseku 2 písm. g) (body 27 až 30).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 10. 2026, [I. ÚS 588/2026](https://www.ustavnysud.sk/docDownload/97f6e142-d087-4962-a60b-bfa5d192a0dc).*
+
+**Sťažnosť proti priznaniu náhrady za prieťahy.** Ústavný súd odmietol sťažnosť štátu podľa odseku 2 písm. d) pre nevyužitie dostupného dovolania. Nerozhodoval preto o námietke, či priznaniu náhrady nemajetkovej ujmy bránilo skoršie finančné zadosťučinenie (body 2, 3 a 14 až 17).
+
+*Ústavný súd SR, uznesenie zo dňa 23. 6. 2020, [II. ÚS 284/2020](https://www.ustavnysud.sk/docDownload/5be1559f-2b59-4876-b36e-20030ce65ae4).*
+
+**Sťažnosť proti dvom rozhodnutiam.** Pri rozsudku krajského súdu sa ústavný súd zaoberal aj postavením dediča a dôkazným bremenom, pri dovolacom uznesení preskúmal odôvodnenie odmietnutia. V bodoch 35 až 40 nezistil pri žiadnom rozhodnutí súvislosť s namietanými právami, ktorá by umožňovala vysloviť ich porušenie. Celú sťažnosť odmietol pre zjavnú neopodstatnenosť.
+
+*Ústavný súd SR, uznesenie zo dňa 26. 1. 2022, [I. ÚS 47/2022](https://www.ustavnysud.sk/docDownload/243dce65-e582-424b-9192-96c8e1e67ad3).*
+
+**Tri napadnuté rozhodnutia a tri dôvody odmietnutia.** Voči okresnému súdu chýbala ústavnému súdu právomoc pre dostupnosť odvolania, voči krajskému súdu bola sťažnosť oneskorená a voči najvyššiemu súdu zjavne neopodstatnená. Ústavný súd tak pri jednej sťažnosti rozlíšil dôvody podľa odseku 2 písm. a), f) a g) podľa toho, ktorý postup preskúmaval (body 17, 23 a 27 až 28).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 9. 2020, [IV. ÚS 452/2020](https://www.ustavnysud.sk/docDownload/b74e35fd-c44c-42d6-a625-fe805e177e7a).*
+
+**Ústavný význam nadbytočného úkonu.** Hoci ústavný súd označil vrátenie spisu na vyžiadanie plnej moci za nadbytočné, skúmal aj jeho význam pre výsledok. Sťažovateľka už pri podaní dovolania nepreukázala jeho spísanie advokátom. Ústavný súd preto v odmietnutí dovolania nezistil namietaný zásah a sťažnosť odmietol podľa odseku 2 písm. g) (body 10 až 13).
+
+*Ústavný súd SR, uznesenie zo dňa 26. 1. 2023, [III. ÚS 34/2023](https://www.ustavnysud.sk/docDownload/e1d748d8-4cf9-4c77-bad6-85b936ae7d5f).*
+
+**Voľba dôvodov samotnými sťažovateľmi.** Podľa bodov 21 a 22 sťažovatelia sami uplatnili len jeden dovolací dôvod. Dovolaciemu súdu preto nebolo možné pripísať odmietnutie prieskumu viacerých súčasne uplatnených dôvodov. Sťažnosť bola odmietnutá podľa odseku 2 písm. g).
+
+*Ústavný súd SR, uznesenie zo dňa 2. 4. 2020, [II. ÚS 134/2020](https://www.ustavnysud.sk/docDownload/c581de69-a269-4ce2-871f-40aab3c14d0e).*
+
+**Predbežné prerokovanie námietky prieťahov.** Ústavný súd preveril osobitne právoplatnosť rozhodnutia vo veci samej aj skončenie dovolacieho konania. Keďže obe konania boli právoplatne skončené pred doručením sťažnosti, v čase jej podania už namietaný stav netrval. Sťažnosť odmietol podľa odseku 2 písm. g) (body 14 až 18).
+
+*Ústavný súd SR, uznesenie zo dňa 12. 11. 2019, [III. ÚS 104/2019](https://www.ustavnysud.sk/docDownload/edf6da18-e184-4212-80a9-94140c8acc35).*
+
+**Kedy súd nevyzval na doplnenie.** Pri námietke porušenia vlastníckeho práva chýbali konkrétne dôvody tvrdeného zásahu. Ústavný súd tento nedostatok považoval za otázku samotnej podstaty návrhu. Výzvu podľa odseku 3 preto nepoužil a v bodoch 24 až 30 vyvodil odmietnutie podľa odseku 2 písm. c). K samostatnej úvahe o rozsudku krajského súdu pozri aj bod 18.
+
+*Ústavný súd SR, uznesenie zo dňa 30. 10. 2019, [II. ÚS 301/2019](https://www.ustavnysud.sk/docDownload/6893dd36-a732-4f6b-9313-974633e8e13b).*
+
+**Zjavná neopodstatnenosť pri spore o trovy.** Ústavný súd preveril spôsob určenia tarifnej hodnoty aj odpovede na námietky k jednotlivým úkonom. Dôvody mestského súdu boli zrozumiteľné a bez znakov svojvôle. Podľa ods. 2 písm. g) odmietol procesné výhrady aj majetkovú námietku založenú na rovnakom tvrdenom pochybení (body 19 až 22).
+
+*Ústavný súd SR, uznesenie zo dňa 14. 4. 2026, [III. ÚS 229/2026](https://www.ustavnysud.sk/docDownload/38502779-6594-4db6-a440-e6e1f6cc07a5).*
+
+**Rozdielne dôvody odmietnutia v jednej sťažnosti.** Proti rozsudku okresného súdu chýbala ústavnému súdu právomoc podľa odseku 2 písm. a). Voči uzneseniu najvyššieho súdu vyhodnotil sťažnosť ako zjavne neopodstatnenú podľa písm. g), keďže dovolací súd primerane odpovedal na podstatné námietky (body 23 a 40 až 43).
+
+*Ústavný súd SR, uznesenie zo dňa 30. 11. 2021, [III. ÚS 640/2021](https://www.ustavnysud.sk/docDownload/666dd0ed-8603-49d6-862a-b36e1b0703ea).*
 
 ### § 58
 
@@ -263,6 +575,54 @@ Použitie ustanovení iných predpisov
 > Ak tento zákon v piatej časti alebo šiestej časti neustanovuje inak, vzťahuje sa na konanie pred ústavným súdom podľa povahy veci primerane Civilný sporový poriadok alebo Správny súdny poriadok.
 
 Ustanovenie zakotvuje subsidiárnu (podpornú) aplikáciu všeobecných procesných kódexov na konanie pred ústavným súdom tam, kde zákon o ústavnom súde nemá vlastnú, špecifickú úpravu. Voľba medzi Civilným sporovým poriadkom a Správnym súdnym poriadkom sa neurčuje mechanicky, ale „podľa povahy veci“ – teda podľa toho, či je predmetná procesná otázka bližšia štruktúre sporového civilného konania (napr. otázky dokazovania, trov konania medzi rovnocennými účastníkmi) alebo štruktúre správneho súdnictva (napr. otázky týkajúce sa preskúmavania aktov verejnej moci). Slovo „primerane“ zdôrazňuje, že ide o analogickú aplikáciu s nevyhnutnými modifikáciami vyplývajúcimi z osobitného postavenia a funkcie ústavného súdu ako orgánu ochrany ústavnosti, nie klasického súdu rozhodujúceho v prvom rade o individuálnych právach a povinnostiach. Ide o typický príklad legislatívnej techniky, ktorá zabraňuje nadbytočnej duplicite procesných pravidiel a súčasne zachováva flexibilitu potrebnú pre sui generis povahu ústavného súdnictva.
+
+**Primerané použitie § 225 Civilného sporového poriadku pri neúplnom výroku**
+
+**Opomenutá sťažnosť po spojení vecí.** Po spojení dvoch vecí ústavný súd rozhodol vo výroku len o sťažnosti jednej osoby. Doplňujúcim uznesením odmietol aj sťažnosť druhého sťažovateľa. Vysvetlil, prečo na ňu mohol vztiahnuť pôvodné odôvodnenie. Obe sťažnosti smerovali proti tomu istému postupu okresného súdu.
+
+*ÚS SR, PLs. ÚS 40/2024, 29. 5. 2024, [ECLI:SK:USSR:2024:PLs.US.40.2024.1](https://www.ustavnysud.sk/docDownload/6d0ca5f2-ad17-4026-a8ae-cdab25c21498), uznesenie, výrok 1.*
+
+*ÚS SR, II. ÚS 431/2024, 24. 9. 2024, [ECLI:SK:USSR:2024:2.US.431.2024.1](https://www.ustavnysud.sk/docDownload/43e39556-b072-47d5-b568-4994d4f37e4a), uznesenie, výrok.*
+
+*ÚS SR, II. ÚS 431/2024, 19. 11. 2024, [ECLI:SK:USSR:2024:2.US.431.2024.2](https://www.ustavnysud.sk/docDownload/c4e9bb79-c49c-4ecf-920a-0d876f73b354), doplňujúce uznesenie, výrok a body 3 až 5.*
+
+**Opomenutá časť jednej sťažnosti.** V konaní proti Slovenskej informačnej službe súd rozhodol o zásahu do súkromného života. Samostatne uplatnenú námietku týkajúcu sa dôstojnosti, cti, dobrej povesti a mena vyriešil až dopĺňacím nálezom. Podľa § 62 v spojení s § 225 ods. 1 Civilného sporového poriadku doplnil chýbajúci výrok a odôvodnil, prečo tejto časti sťažnosti nevyhovel.
+
+*ÚS SR, II. ÚS 49/2024, 29. 1. 2025, [ECLI:SK:USSR:2025:2.US.49.2024.1](https://www.ustavnysud.sk/docDownload/92d0b6a2-0400-468d-9f19-29dacdb13bdb), nález, výroky 1 až 3.*
+
+*ÚS SR, II. ÚS 49/2024, 11. 3. 2025, [ECLI:SK:USSR:2025:2.US.49.2024.2](https://www.ustavnysud.sk/docDownload/c167b681-7bb9-4c16-82a4-337baf2f57d1), dopĺňací nález, body 3 a 4.*
+
+**Trovy ustanovených zástupcov.** V ďalšej veci ústavný súd pri odmietnutí sťažnosti nerozhodol o trovách dvoch postupne ustanovených zástupcov. V neskoršom uznesení posudzoval úkony každého z nich osobitne. Prvému priznal odmenu za prípravu a prevzatie zastupovania. Odmenu za doplnenie sťažnosti mu nepriznal pre nedostatočné zistenie skutkového stavu a nedostatok spolupráce. Druhému priznal aj odmenu za nahliadnutie do spisu a doplnenie sťažnosti.
+
+*ÚS SR, II. ÚS 342/2025, 23. 9. 2026, [ECLI:SK:USSR:2026:2.US.342.2025.2](https://www.ustavnysud.sk/docDownload/eeb71a25-e226-49b8-92fe-bb66826447a5), uznesenie, výrok.*
+
+*ÚS SR, II. ÚS 342/2025, 27. 10. 2026, [ECLI:SK:USSR:2026:2.US.342.2025.3](https://www.ustavnysud.sk/docDownload/2e480fb0-c8de-4626-b983-6132108e77b9), uznesenie o trovách, body 4 až 11.*
+
+**Časové znenie.** Pri rozhodnutiach z novembra 2024 a marca 2025 odkazoval § 62 na Civilný sporový poriadok s výhradou, že to povaha veci nevylučuje. Znenie účinné od 1. decembra 2025 uvádza aj Správny súdny poriadok. Bod 5 uznesenia o trovách z 27. októbra 2026 reprodukuje skoršie znenie § 62.
+
+**Primerané použitie pravidla o prijímateľovi náhrady trov.** Pri určení spôsobu zaplatenia trov zastúpenia ústavný súd použil prostredníctvom § 62 ustanovenie § 263 ods. 1 Civilného sporového poriadku. Krajskému súdu uložil zaplatiť náhradu priznanú sťažovateľovi na účet jeho advokáta (bod 37).
+
+*Ústavný súd SR, nález zo dňa 26. 5. 2022, [IV. ÚS 203/2022](https://www.ustavnysud.sk/docDownload/dc14970e-d2e3-4c15-b972-8353158b9932).*
+
+**Použitie civilného procesného pravidla pri úhrade trov.** Pri určení spôsobu úhrady priznanej náhrady trov právneho zastúpenia ústavný súd spojil § 62 s § 263 Civilného sporového poriadku. Najvyššiemu súdu uložil zaplatiť sumu na účet právneho zástupcu sťažovateľky v lehote dvoch mesiacov od právoplatnosti nálezu.
+
+*Ústavný súd SR, nález zo dňa 29. 1. 2026, [III. ÚS 652/2025](https://www.ustavnysud.sk/docDownload/75d8e61e-bfd5-4cb2-b99c-f40581f8d4d6).*
+
+**Primerané použitie pravidiel o oprave rozsudku.** Ústavný súd pri oprave záhlavia svojho nálezu z 28. septembra 2023 použil § 224 Civilného sporového poriadku. Nesprávne označenie sudcu spravodajcu vyhodnotil ako chybu v písaní (body 2 až 4).
+
+*Ústavný súd SR, opravné uznesenie zo dňa 3. 12. 2025, [III. ÚS 343/2022](https://www.ustavnysud.sk/docDownload/7f9339fa-c0ef-4472-8dd8-f2b6c495de65).*
+
+**Použitie civilného procesného predpisu pri platení trov.** V bode 42 ústavný súd spojil § 62 s § 263 CSP. Najvyššiemu súdu uložil uhradiť priznanú náhradu na účet právnej zástupkyne sťažovateľky do dvoch mesiacov od právoplatnosti nálezu.
+
+*Ústavný súd SR, nález zo dňa 4. 8. 2022, [III. ÚS 198/2022](https://www.ustavnysud.sk/docDownload/96a1b5df-64bd-43f0-ad4e-ac65c14edb4f).*
+
+**Použitie pravidla o platbe advokátke.** Pri určení spôsobu úhrady trov konania pred ústavným súdom súd prostredníctvom § 62 použil § 263 CSP. Najvyššiemu súdu uložil úhradu na účet advokátky zastupujúcej sťažovateľku (výrok 3 a bod 21).
+
+*Ústavný súd SR, nález zo dňa 15. 6. 2023, [III. ÚS 194/2023](https://www.ustavnysud.sk/docDownload/7c2b3f46-c53c-48ae-971f-addc281d4e76).*
+
+**Primerané použitie pravidla o prijímateľovi náhrady.** Ústavný súd pri určení spôsobu úhrady trov zohľadnil § 263 CSP. Keďže advokát zomrel a sťažovateľ ako advokát mohol pokračovať sám, povinnosť zaplatiť náhradu na účet právneho zástupcu neuložil (bod 35).
+
+*Ústavný súd SR, nález zo dňa 12. 4. 2022, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/85e49824-28ce-48e9-a89b-f521aa298e53).*
 
 ### § 63
 
@@ -371,6 +731,58 @@ Ustanovenie zakotvuje ako základné pravidlo tzv. zásadu vlastných trov – k
 
 *(DRUHÁ HLAVA – KONANIE O SÚLADE PRÁVNYCH PREDPISOV)*
 
+**Náhrada trov úspešného sťažovateľa.** Po vyslovení porušenia práva na súdnu ochranu ústavný súd podľa § 73 ods. 3 priznal náhradu za prevzatie a prípravu zastúpenia a za podanie ústavnej sťažnosti. Za každý z dvoch úkonov v roku 2021 počítal odmenu 181,17 eura a režijný paušál 10,87 eura. Spolu priznal 384,08 eura (body 34 až 36).
+
+*Ústavný súd SR, nález zo dňa 26. 5. 2022, [IV. ÚS 203/2022](https://www.ustavnysud.sk/docDownload/dc14970e-d2e3-4c15-b972-8353158b9932).*
+
+**Prínos repliky pre rozhodovanie o trovách.** Ústavný súd priznal náhradu za prevzatie a prípravu zastúpenia a za podanie ústavnej sťažnosti. Náhradu za repliku nepriznal, lebo nepriniesla nové skutočnosti ani informácie. Náhradu trov v sume 949,17 eura uložil najvyššiemu súdu. Finančné zadosťučinenie rozdelil samostatným výrokom medzi dva súdy.
+
+*Ústavný súd SR, nález zo dňa 29. 1. 2026, [III. ÚS 652/2025](https://www.ustavnysud.sk/docDownload/75d8e61e-bfd5-4cb2-b99c-f40581f8d4d6).*
+
+**Úkony v rôznych rokoch.** Pri priznaní trov ústavný súd rozlíšil prevzatie a prípravu zastúpenia a podanie sťažnosti v roku 2020 od repliky v roku 2024. Pre jednotlivé roky uviedol osobitne sadzbu odmeny aj režijný paušál. Pri výpočte zohľadnil, že zástupca bol platiteľom DPH (body 41 a 42).
+
+*Ústavný súd SR, nález zo dňa 23. 5. 2024, [I. ÚS 79/2024](https://www.ustavnysud.sk/docDownload/9e198f20-7ddc-4dbd-b091-b0254a980f6b).*
+
+**Náhrada trov pri čiastočnom úspechu.** Hoci ústavný súd časti sťažnosti nevyhovel, zistené porušenie práv podľa bodu 39 odôvodňovalo úplnú náhradu trov právneho zastúpenia krajským súdom. Do priznanej sumy 710,34 eura zahrnul dva úkony z roku 2022 a repliku z roku 2023, paušálne výdavky a DPH.
+
+*Ústavný súd SR, nález zo dňa 18. 8. 2023, [III. ÚS 216/2023](https://www.ustavnysud.sk/docDownload/3b82324e-fab5-4f6b-addb-a19ea5fe2d1e).*
+
+**Rozlíšenie úkonov právnej služby.** Ústavný súd priznal náhradu za prípravu a prevzatie zastúpenia, sumarizovanú sťažnosť a vyjadrenie k stanovisku najvyššieho súdu. Poradu nepovažoval za rozhodnú pre výsledok a vlastné doplnenia sťažovateľa za úkony právnej služby nepokladal ani pri ich doručení cez zástupkyňu (bod 128).
+
+*Ústavný súd SR, nález zo dňa 30. 10. 2024, [I. ÚS 245/2024](https://www.ustavnysud.sk/docDownload/145f4898-ddd3-4696-87fd-06feb3893071).*
+
+**Tretí úkon právnej služby.** Ústavný súd zahrnul do náhrady podľa odseku 3 aj vyjadrenie k stanoviskám odporcu a zúčastnenej osoby. Za tri úkony z roku 2020 spolu s paušálom a DPH priznal 675,43 eura (body 20 a 21).
+
+*Ústavný súd SR, nález zo dňa 9. 2. 2021, [IV. ÚS 479/2020](https://www.ustavnysud.sk/docDownload/1d0d885c-6b1c-45b3-ac08-5a794074f043).*
+
+**Prínos repliky.** Sťažovateľke patrilo 384,08 eura za prevzatie a prípravu zastúpenia a podanie sťažnosti vrátane paušálov. Náhradu za repliku doručenú 3. mája 2022 súd nepriznal, keďže podľa jeho hodnotenia vec bližšie neobjasnila (bod 41).
+
+*Ústavný súd SR, nález zo dňa 4. 8. 2022, [III. ÚS 198/2022](https://www.ustavnysud.sk/docDownload/96a1b5df-64bd-43f0-ad4e-ac65c14edb4f).*
+
+**Úkony pred ústavným súdom.** Sťažovateľke priznal ústavný súd 460,68 € vrátane DPH za prevzatie a prípravu zastúpenia a podanie sťažnosti. Náhradu za repliku nepriznal, keďže neprispela k objasneniu veci a sťažovateľka ju ani nežiadala. O trovách dovolania sa malo rozhodnúť osobitne (body 18 až 20).
+
+*Ústavný súd SR, nález zo dňa 15. 6. 2023, [III. ÚS 194/2023](https://www.ustavnysud.sk/docDownload/7c2b3f46-c53c-48ae-971f-addc281d4e76).*
+
+**Trovy ústavnej sťažnosti.** Podľa odseku 3 súd priznal sťažovateľovi 375,24 eura za dva úkony právnej služby z roku 2020 vrátane režijných paušálov. Najvyššiemu súdu uložil zaplatiť túto sumu do dvoch mesiacov od právoplatnosti nálezu (výrok 3 a body 33 až 35).
+
+*Ústavný súd SR, nález zo dňa 12. 4. 2022, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/85e49824-28ce-48e9-a89b-f521aa298e53).*
+
+**Vyčíslenie trov pri čiastočnom úspechu.** Hoci Ústavný súd vo zvyšku sťažnosti nevyhovel, priznal uplatnených 519,39 eura za tri úkony právnej služby vrátane režijných paušálov. Okresnému súdu uložil zaplatiť sumu na účet právneho zástupcu do dvoch mesiacov od právoplatnosti nálezu (výroky 3 a 4, body 39 a 40).
+
+*Ústavný súd SR, nález zo dňa 22. 10. 2019, [II. ÚS 100/2019](https://www.ustavnysud.sk/docDownload/c1bbe8f4-3293-4e80-8e9b-73831c173969).*
+
+**Trovy pri čiastočnom úspechu sťažnosti.** Popri zadosťučinení 500 eur priznal Ústavný súd sťažovateľovi samostatnú náhradu trov 562,86 eura. Do náhrady zahrnul prevzatie a prípravu zastúpenia, podanie sťažnosti aj stanovisko k vyjadreniu okresného súdu (body 24 a 25).
+
+*Ústavný súd SR, nález zo dňa 11. 2. 2021, [II. ÚS 352/2020](https://www.ustavnysud.sk/docDownload/9837355f-0309-4428-bcf4-3302ade4ea64).*
+
+**Výpočet a rozsah žiadanej náhrady.** Ústavný súd uznal prevzatie a prípravu zastúpenia aj podanie sťažnosti. Replika podľa neho nepriniesla argumenty ovplyvňujúce výsledok. Za dva úkony s paušálmi a DPH vypočítal 432,90 eura. Sťažovateľ však svoj návrh na 422,72 eura nezmenil a súd mu priznal túto nižšiu sumu (body 40 až 42).
+
+*Ústavný súd SR, nález zo dňa 24. 3. 2022, [III. ÚS 431/2020](https://www.ustavnysud.sk/docDownload/a2c3ff2c-af69-481f-b1ca-18a90574e04f).*
+
+**Ktorý zo súdov nahradí trovy ústavného konania.** Hoci nález konštatoval porušenie práva rozhodnutiami dvoch súdov, náhradu 498,55 eura uložil iba krajskému súdu. Jeho výrok o nároku bol podkladom pre neskoršie vyčíslenie trov okresným súdom (výroky 1 až 3 a bod 32).
+
+*Ústavný súd SR, nález zo dňa 20. 2. 2020, [II. ÚS 157/2019](https://www.ustavnysud.sk/docDownload/4002ca62-7019-4a9a-844b-10529781046b).*
+
 ### § 74
 
 **Doslovné znenie:**
@@ -409,6 +821,10 @@ Ustanovenie dopĺňa všeobecné náležitosti návrhu podľa § 43 o osobitné 
 
 - *NS SR* [8Cdo/39/2018](https://obcan.justice.sk/content/public/item/a2cf0bdc-5183-4c72-bebd-c4c6511e8cb1) — 21. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-39-2018.md)
   > „Súd je preto povinný konanie prerušiť (§ 162 ods. 1 písm. b/ C. s. p.) a vec predložiť ústavnému súdu na rozhodnutie formou návrhu na začatie konania o súlade právnych predpisov, ktorý musí spĺňať náležitosti § 39 ods. 3, § 43 ods. 1 až 3 a § 75 písm. a/ až c/ zákona Národnej rady Slovenskej republiky č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov“
+
+**Dôvody pochybností všeobecného súdu.** Ústavný súd SR v bode 25 spojil prerušenie trestného konania na účely kontroly súladu predpisov s obsahom návrhu podľa písm. b). Všeobecný súd musí v návrhu uviesť dôvody vlastných pochybností o súlade napadnutej úpravy s predpisom vyššej právnej sily alebo s medzinárodnou zmluvou.
+
+*Ústavný súd SR, uznesenie zo dňa 9. 11. 2023, [III. ÚS 581/2023](https://www.ustavnysud.sk/docDownload/54e71361-e7b9-46f1-826d-ebd0af71ccc9).*
 
 ### § 76
 
@@ -579,9 +995,13 @@ Ustanovenie rieši citlivú otázku dopadu straty účinnosti protiústavného p
 - *NSS SR* [2Sžrk/6/2020](https://obcan.justice.sk/content/public/item/0eddb117-2a10-4383-822f-a7718fca688d) — 24. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžrk-6-2020.md)
   > „Odpoveď na položenú otázku môžeme nájsť v § 93 zákona č. 314/2018 Z.z., v ktorom zákonodarca stanovil dopad účinkov nálezu na právoplatné rozhodnutia vydané v civilnom súdnom konaní alebo správnom súdnom konaní.“
   >
-  > „nemá strata účinnosti tohto právneho predpisu (resp. jeho časti alebo ustanovenia) na právoplatnosť takéhoto rozhodnutia žiaden vplyv. Ak však takýmto rozhodnutím súdu bola uložená povinnosť, nemožno splnenie tejto povinnosti nútene vymáhať, t.j. takéto rozhodnutie ex lege prestáva byť exekučným … titulom.“
+  > „nemá strata účinnosti tohto právneho predpisu (resp. jeho časti alebo ustanovenia) na právoplatnosť takéhoto rozhodnutia žiaden vplyv. Ak však takýmto rozhodnutím súdu bola uložená povinnosť, nemožno splnenie tejto povinnosti nútene vymáhať, t.j. takéto rozhodnutie ex lege prestáva byť exekučným titulom.“
 - *NSS SR* [31D/1/2021](https://obcan.justice.sk/content/public/item/7eaa5968-69e1-4ac2-bff5-33e506f2adce) — 29. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-31D-1-2021.md)
   > „Samotná ústava počíta so spätnými účinkami len v oblasti trestného zákonodarstva, a to v jej čl. 50 ods. 6. Parciálne modifikované prvky takých účinkov sú (avšak bez použiteľnosti v posudzovanom prípade) upravené v § 93 ods. 1 a 2 zákona č. 314/2018 Z. z., a to na účel kompenzácie skoršieho pôsobenia normatívnych účinkov právneho predpisu, ktorý sa následne v dôsledku vyhlásenia derogačného nálezu ústavného súdu ocitol (celkovo alebo čiastočne) v pozícii nesúladu s právnym predpisom vyššej právnej sily.“
+
+**Vzťah straty účinnosti a uloženej sankcie.** Krajský súd pri spoločnom posúdení odseku 1 a § 394 ods. 4 písm. b) Trestného poriadku skúmal účinok zmeny na trest. Dospel k záveru, že sprísnenie sadzby podľa asperačnej zásady neovplyvnilo výmeru určenú podľa § 47 Trestného zákona. Ústavný súd prijal odôvodnenie nepovolenia obnovy ako celok (body 15, 16 a 29).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 3. 2024, [II. ÚS 125/2024](https://www.ustavnysud.sk/docDownload/0d76fb40-f810-4163-b87c-6853425d4a9e).*
 
 ### § 94
 

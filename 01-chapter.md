@@ -181,6 +181,24 @@ Ustanovenie zavádza mechanizmus zjednocovania judikatúry medzi jednotlivými s
 - *NS SR* [2Obdo/37/2023](https://obcan.justice.sk/content/public/item/ba5e3bb7-9439-4227-947c-e0f1e317be29) — 30. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-37-2023.md)
   > „Najvyšší súd v tejto súvislosti však poukazuje na skutočnosť, že právny názor ústavného súdu vyslovený v tejto veci nie je v súlade s ustálenou rozhodovacou praxou ústavného súdu, o ktorej sa ústavný súd v rozhodnutí sp. zn. II. ÚS 430/2023 zo dňa 20. septembra 2023 vyjadril nasledovne: „Z uvedeného prehľadu rozhodovacej činnosti ústavného súdu je zrejmé, že právny názor vyslovený vo veci sp. zn. III. ÚS 269/2022 je rozdielny ako právny názor prijatý ústavným súdom vo veciach sp. zn. I. ÚS 484/2019, I. ÚS 495/2020, IV. ÚS 8/2021, III. ÚS 243/2021 a sp. zn. I. ÚS 311/2021, avšak nebol predmetom zjednotenia odlišných právnych názorov senátov ústavného súdu v súlade s § 13 ods. 1 zákona č. 314/2018 Z. z. o Ústavnom súde Slovenskej republiky a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „zákon o ústavnom súde"). Z tohto dôvodu ho ústavný súd nepovažuje za právny názor, ktorým by bol senát ústavného súdu v tejto veci viazaný.“
 
+**Vývoj rozhodovacej praxe a návrh na zjednotenie.** Pri sťažnosti týkajúcej sa formy odporu v upomínacom konaní sa štvrtý senát výslovne zaoberal skoršími nálezmi III. ÚS 380/2020 a I. ÚS 484/2020. Vysvetlil, že dôveru v určitý spôsob rozhodovania vyvoláva ustálená prax v porovnateľných veciach. Po oboch nálezoch sa podľa senátu rozhodovanie ustálilo natoľko, že ich bolo možné spätne vyhodnotiť ako ojedinelé. Tým v tejto veci odôvodnil, prečo nevyužil postup podľa § 13. Išlo o vysvetlenie postupu senátu pri odmietnutí sťažnosti. Plénum v tomto konaní o zjednotení nerozhodovalo.
+
+*ÚS SR, uznesenie z 29. júla 2026, [IV. ÚS 423/2026-9](https://www.ustavnysud.sk/docDownload/070def40-c6e7-418a-aae0-239298bc649d), ECLI:SK:USSR:2026:4.US.423.2026.1, výrok a body 8 až 10.*
+
+<a name="jud-sk-13-podpis-c4353"></a>
+
+**Od rozdielnych názorov k zjednoteniu.** Konštatovanie o chýbajúcom zjednotení citované v uznesení 2Obdo/37/2023 zachytáva skorší stav. Plénum v júni 2025 porovnalo názor prvého senátu vo veci I. ÚS 311/2021 s odlišným názorom tretieho senátu vo veci III. ÚS 445/2024. Plénum považovalo za ústavne prípustné odmietnutie dovolania odoslaného z elektronickej schránky advokáta, ktoré svojím kvalifikovaným elektronickým podpisom autorizoval na to poverený zamestnanec advokáta.
+
+*ÚS SR, uznesenie pléna [PLz. ÚS 3/2025](https://www.ustavnysud.sk/docDownload/1a99d063-757d-4789-8afd-032745c045f6) zo dňa 23.06.2025, ECLI:SK:USSR:2025:PLz.US.3.2025.1, výrok a body 15 až 17 a 29 až 35.* · [Karta rozhodnutia](judikatura/US-SR-PLz-US-3-2025.md)
+
+**Odlišné stanovisko.** Sudcovia Ivan Fiačan, Robert Šorl a Martin Vernarský považovali záruky pri podpise povereným zamestnancom konajúcim v mene advokáta za porovnateľné a uprednostnili vecné prerokovanie dovolania. [Odlišné stanovisko, body 9 až 13](https://www.ustavnysud.sk/docDownload/6d55860f-ff20-477d-b804-e7a5fb2fbfa1)
+
+<a name="jud-sk-13-podpis-c4820"></a>
+
+**Viazanosť senátu po zjednotení.** Tretí senát sám inicioval konanie o zjednotení. V bode 18 následného nálezu výslovne vychádzal z viazanosti uznesením pléna podľa odseku 1 tretej vety. Ústavným sťažnostiam proti uzneseniam najvyššieho súdu 1Obdo/62/2023 a 2Obdo/37/2023 o odmietnutí dovolaní nevyhovel.
+
+*ÚS SR, nález [III. ÚS 445/2024](https://www.ustavnysud.sk/docDownload/1be0f9c7-3693-43f7-9a85-7d1993bf61ae) zo dňa 19.08.2025, ECLI:SK:USSR:2025:3.US.445.2024.1, výrok a body 16 až 19.* · [Karta rozhodnutia](judikatura/US-SR-III-US-445-2024.md)
+
 ### § 14
 
 **Doslovné znenie:**
@@ -516,6 +534,10 @@ Ustanovenie zavádza dve doplnkové procesné kategórie subjektov konania popri
 
 Druhý diel prvej hlavy piatej časti upravuje zastúpenie účastníkov v konaní pred ústavným súdom, pričom základným pravidlom je povinné zastúpenie navrhovateľa advokátom počas celého konania (odsek 1). Táto zásada tzv. advokátskeho (kvalifikovaného) zastúpenia zodpovedá povahe konania pred ústavným súdom ako vysoko špecializovaného konania, v ktorom sa vyžaduje odborná právna kvalifikácia na formuláciu návrhu a jeho odôvodnenie z hľadiska ústavnosti. Výnimku z povinného zastúpenia predstavuje jednak situácia, keď je samotný navrhovateľ advokátom (odsek 2 – logicky, keďže sám disponuje požadovanou odbornou kvalifikáciou), jednak osobitná úprava v § 35, ktorá rieši zastupovanie orgánov verejnej moci a súdov ako navrhovateľov (tieto majú vlastný špecifický režim zastúpenia nezávislý od všeobecnej povinnosti advokátskeho zastúpenia fyzických a právnických osôb). Nedostatok povinného zastúpenia advokátom tam, kde ho zákon vyžaduje, predstavuje procesnú vadu návrhu, ktorá môže viesť k jeho odmietnutiu, ak nie je v stanovenej lehote odstránená.
 
+**Úmrtie zástupcu počas konania.** Sťažovateľ bol sám advokátom, takže po smrti svojho advokáta si nemusel zvoliť ďalšieho. Táto okolnosť ovplyvnila aj určenie príjemcu priznanej náhrady trov (bod 35).
+
+*Ústavný súd SR, nález zo dňa 12. 4. 2022, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/85e49824-28ce-48e9-a89b-f521aa298e53).*
+
 ### § 35
 
 **Doslovné znenie:**
@@ -540,6 +562,58 @@ Ustanovenie vylučuje pri konaní pred ústavným súdom substitúciu advokáta 
 > (2) Trovy ustanoveného právneho zástupcu znáša štát.
 
 Ustanovenie zabezpečuje reálnu dostupnosť ústavnosúdnej ochrany aj pre navrhovateľov, ktorí si vzhľadom na svoje majetkové pomery nemôžu dovoliť uhradiť trovy povinného advokátskeho zastúpenia vyžadovaného podľa § 34. Ústavný súd môže na žiadosť takéhoto navrhovateľa ustanoviť právneho zástupcu, pričom zákon stanovuje dve kumulatívne podmienky: nepriaznivé majetkové pomery navrhovateľa a súčasne skutočnosť, že nejde o zrejme bezúspešné uplatňovanie nároku na ochranu ústavnosti (teda návrh musí mať aspoň určitú mieru vecnej opodstatnenosti, aby sa predišlo zneužívaniu tohto inštitútu na zjavne neúspešné podania) – posúdenie oboch podmienok je ponechané na uváženie ústavného súdu („môže ustanoviť“), nejde teda o nárokové právo. Zákon zároveň stanovuje subsidiaritu tohto mechanizmu voči všeobecnému systému poskytovania právnej pomoci podľa osobitného predpisu (typicky ide o právnu pomoc poskytovanú Centrom právnej pomoci) – ak je možné zástupcu ustanoviť týmto všeobecným postupom, ustanovenie zástupcu priamo ústavným súdom sa neuplatní. Odsek 2 zakotvuje, že trovy takto ustanoveného právneho zástupcu znáša štát, čím sa zabraňuje tomu, aby nedostatočné majetkové pomery boli skutočnou prekážkou reálneho prístupu k ústavnosúdnej ochrane základných práv a slobôd.
+
+**Zrejmá bezúspešnosť nároku.** Žiadosť, pomery navrhovateľa a absenciu zrejme bezúspešného uplatnenia nároku posudzoval súd ako súčasne potrebné predpoklady. V bodoch 26 a 27 vyvodil z obsahu sťažnosti a výsledku jej predbežného prerokovania zrejmú bezúspešnosť. Preto žiadosti o ustanovenie zástupcu nevyhovel.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2021, [II. ÚS 497/2021](https://www.ustavnysud.sk/docDownload/1ab44246-e230-4d21-a274-d65cc837413e).*
+
+**Zrejmá bezúspešnosť pri viacerých napadnutých rozhodnutiach.** Ústavný súd posúdil prekážky prieskumu každej časti sťažnosti osobitne. Vo vzťahu k jednotlivým rozhodnutiam zistil nedostatok právomoci, oneskorenosť a chýbajúce zákonné náležitosti. Z týchto výsledkov vyvodil zjavnú bezúspešnosť uplatňovania nároku. Keďže podmienky § 37 ods. 1 musia byť splnené súčasne, už tento záver postačil na nevyhovenie žiadosti o ustanovenie právneho zástupcu (body 22 až 25).
+
+*Ústavný súd SR, uznesenie zo dňa 11. 11. 2021, [II. ÚS 530/2021](https://www.ustavnysud.sk/docDownload/0920eef0-031a-4c25-85d5-9c8a7cdf6bfa).*
+
+**Samostatný význam zrejmej bezúspešnosti.** Ústavný súd uviedol, že splnenie podmienky týkajúcej sa majetkových pomerov nebolo preukázané. Aj keby od tejto otázky odhliadol, výsledok predbežného prerokovania už ukázal zjavnú bezúspešnosť uplatňovania nároku. Tá sama pri kumulatívnych podmienkach § 37 ods. 1 postačila na nevyhovenie žiadosti o ustanovenie právneho zástupcu (body 14 až 16).
+
+*Ústavný súd SR, uznesenie zo dňa 9. 2. 2023, [I. ÚS 85/2023](https://www.ustavnysud.sk/docDownload/619ca034-2d4a-4e03-9fca-5ac350581fb2).*
+
+**Žiadosť ako predpoklad ustanovenia zástupcu.** Sťažovateľ nepreukázal zastúpenie advokátom a ani nepožiadal o ustanovenie zástupcu. Ústavný súd zdôraznil potrebu žiadosti. Pri jej posúdení musia byť súčasne splnené podmienky týkajúce sa majetkových pomerov a toho, že nejde o zrejme bezúspešné uplatňovanie nároku.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 6. 2020, [II. ÚS 310/2020](https://www.ustavnysud.sk/docDownload/a8a8550d-6568-43d5-8fc6-799e50b9f7f8).*
+
+**Zrejmá bezúspešnosť a žiadosť o právne zastúpenie.** Ústavný súd skúmal žiadosť, majetkové pomery odôvodňujúce ustanovenie zástupcu a podmienku, že nejde o zrejme bezúspešné uplatňovanie nároku, ako súčasne vyžadované predpoklady. Dôvod na odmietnutie ústavnej sťažnosti v tejto veci znamenal zrejmú bezúspešnosť. Preto žiadosti nevyhovel.
+
+*Ústavný súd SR, uznesenie zo dňa 11. 10. 2023, [I. ÚS 543/2023](https://www.ustavnysud.sk/docDownload/89bb9388-b93b-44fd-979d-05bc7520626c).*
+
+**Trovy ustanoveného advokáta po neúspechu sťažnosti.** Po nevyhovení ústavnej sťažnosti nálezom z 23. júna 2022 ústavný súd samostatným uznesením rozhodol o trovách advokáta, ktorého sťažovateľovi ustanovil. Podľa ods. 2 ich znášal štát. Kancelárii ústavného súdu uložil zaplatiť advokátovi 410,26 eura do dvoch mesiacov od právoplatnosti uznesenia.
+
+*Ústavný súd SR, uznesenie zo dňa 30. 6. 2022, [III. ÚS 530/2021](https://www.ustavnysud.sk/docDownload/6d3adf61-c221-4a1e-850f-40824f6f35ac).*
+
+**Kumulatívne podmienky zastúpenia.** V bodoch 47 a 48 ústavný súd vychádzal z obsahu sťažnosti a výsledku jej predbežného prerokovania. Záver o zrejme bezúspešnom uplatňovaní nároku sám postačoval na nevyhovenie žiadosti o ustanovenie právneho zástupcu.
+
+*Ústavný súd SR, uznesenie zo dňa 15. 4. 2021, [III. ÚS 263/2021](https://www.ustavnysud.sk/docDownload/e4b89e63-2a88-44fb-bc75-a9e39351c9e8).*
+
+**Žiadosť o zastúpenie pri odmietnutí sťažnosti.** Podmienky ustanovenia zástupcu posudzoval ústavný súd kumulatívne. Keďže zistil dôvody na odmietnutie sťažnosti, považoval uplatnenie nároku za zrejme bezúspešné. Už nesplnenie tejto podmienky postačilo na nevyhovenie žiadosti (bod 36).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 3. 2024, [II. ÚS 125/2024](https://www.ustavnysud.sk/docDownload/0d76fb40-f810-4163-b87c-6853425d4a9e).*
+
+**Poradie skúmania podmienok zastúpenia.** Po doplnení napadnutého uznesenia mohol ústavný súd posúdiť námietky aj bez ďalšieho zisťovania majetkových pomerov. Zjavná neopodstatnenosť sťažnosti znamenala zrejme bezúspešné uplatňovanie nároku. Pri kumulatívnych podmienkach to postačilo na nevyhovenie žiadosti (body 9 a 16 až 19).
+
+*Ústavný súd SR, uznesenie zo dňa 20. 11. 2025, [I. ÚS 672/2025](https://www.ustavnysud.sk/docDownload/f5aac32c-6e51-4202-8f93-bcaf33e93d6c).*
+
+**Samotná žiadosť o ustanovenie zástupcu.** Žiadateľ netvrdil ani nepreukázal, že jeho majetkové pomery odôvodňovali ustanovenie právneho zástupcu. Podľa ústavného súdu tento nedostatok už sám postačoval na nevyhovenie žiadosti (bod 14).
+
+*Ústavný súd SR, uznesenie zo dňa 24. 4. 2024, [IV. ÚS 214/2024](https://www.ustavnysud.sk/docDownload/3d8ede27-13ca-45af-af3f-1ab521e18948).*
+
+**Vyhliadky sťažnosti pri žiadosti o zastúpenie.** Ústavný súd posudzoval tri podmienky kumulatívne. Keďže sťažnosť sčasti presahovala jeho právomoc a vo zvyšku bola zjavne neopodstatnená, išlo o zrejme bezúspešné uplatňovanie nároku na ochranu ústavnosti. Žiadosti o ustanovenie zástupcu nevyhovel (body 44 až 47).
+
+*Ústavný súd SR, uznesenie zo dňa 17. 9. 2019, [I. ÚS 383/2019](https://www.ustavnysud.sk/docDownload/520e0794-4f0c-4588-bad8-ef176202a3a5).*
+
+**Vyhliadky sťažnosti pri žiadosti o advokáta.** Sťažovateľ doložil aj potvrdenie o svojich pomeroch. Po preskúmaní napadnutého uznesenia však ústavný súd považoval uplatnenie nároku za zrejme bezúspešné a z tohto dôvodu žiadosti nevyhovel (body 6 a 9).
+
+*Ústavný súd SR, uznesenie zo dňa 14. 10. 2021, [III. ÚS 559/2021](https://www.ustavnysud.sk/docDownload/63df8b7d-ad50-413c-8be4-3895b922f274).*
+
+**Poradie skúmania predpokladov právnej pomoci.** Po zistení dôvodov odmietnutia všetkých troch častí sťažnosti súd vyhodnotil uplatňovanie nároku ako zrejme bezúspešné. Keďže podmienky sa museli splniť súčasne, nevyžadoval už doklady o majetkových pomeroch a žiadosti nevyhovel (body 12, 13 a 28).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 9. 2020, [IV. ÚS 452/2020](https://www.ustavnysud.sk/docDownload/b74e35fd-c44c-42d6-a625-fe805e177e7a).*
 
 ### § 38
 
